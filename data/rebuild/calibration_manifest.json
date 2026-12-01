@@ -1,0 +1,18 @@
+{
+  "rows": 2474,
+  "movies": {
+    "十二生肖": 245,
+    "九层妖塔": 244,
+    "大圣归来": 247,
+    "栀子花开": 245,
+    "夏洛特烦恼": 248,
+    "西游降魔篇": 248,
+    "西游伏妖篇": 249,
+    "爱乐之城": 248,
+    "泰囧": 250,
+    "何以笙箫默": 250
+  },
+  "sha256": "753ad16c15b70858071c5c3666660421e5853fe096608f0f13178f25bf7e4399",
+  "purpose": "Extra comments from original 10 training movies, not used to fine-tune semantic encoder. Train/validation/test text hashes excluded for exact dedup; no held-out test labels used.",
+  "sampling": "Seeded reservoir at most250 per original training movie from complete recovered source records. Conflicting exact labels removed."
+}

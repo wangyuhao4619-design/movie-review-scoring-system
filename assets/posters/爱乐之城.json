@@ -1,0 +1,49 @@
+{
+  "type": "standard",
+  "title": "La La Land",
+  "displaytitle": "<i>La La Land</i>",
+  "namespace": {
+    "id": 0,
+    "text": ""
+  },
+  "wikibase_item": "Q20856802",
+  "titles": {
+    "canonical": "La_La_Land",
+    "normalized": "La La Land",
+    "display": "<i>La La Land</i>"
+  },
+  "pageid": 47204682,
+  "thumbnail": {
+    "source": "https://upload.wikimedia.org/wikipedia/en/a/ab/La_La_Land_%28film%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "width": 260,
+    "height": 385
+  },
+  "originalimage": {
+    "source": "https://upload.wikimedia.org/wikipedia/en/a/ab/La_La_Land_%28film%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "width": 260,
+    "height": 385
+  },
+  "lang": "en",
+  "dir": "ltr",
+  "revision": "1388101444",
+  "tid": "59320cb7-e9b5-11f1-9876-ee88c86f1514",
+  "timestamp": "2026-11-26T16:20:52Z",
+  "description": "2016 film by Damien Chazelle",
+  "description_source": "local",
+  "content_urls": {
+    "desktop": {
+      "page": "https://en.wikipedia.org/wiki/La_La_Land",
+      "revisions": "https://en.wikipedia.org/wiki/La_La_Land?action=history",
+      "edit": "https://en.wikipedia.org/wiki/La_La_Land?action=edit",
+      "talk": "https://en.wikipedia.org/wiki/Talk:La_La_Land"
+    },
+    "mobile": {
+      "page": "https://en.wikipedia.org/wiki/La_La_Land",
+      "revisions": "https://en.wikipedia.org/wiki/Special:History/La_La_Land",
+      "edit": "https://en.wikipedia.org/wiki/La_La_Land?action=edit",
+      "talk": "https://en.wikipedia.org/wiki/Talk:La_La_Land"
+    }
+  },
+  "extract": "La La Land is a 2016 American musical romantic comedy drama film written and directed by Damien Chazelle. It stars Ryan Gosling and Emma Stone as a struggling jazz pianist and an aspiring actress who meet and fall in love while pursuing their dreams in Los Angeles. The supporting cast includes John Legend, Rosemarie DeWitt, Finn Wittrock, and J. K. Simmons.",
+  "extract_html": "<p><i><b>La La Land</b></i> is a 2016 American musical romantic comedy drama film written and directed by Damien Chazelle. It stars Ryan Gosling and Emma Stone as a struggling jazz pianist and an aspiring actress who meet and fall in love while pursuing their dreams in Los Angeles. The supporting cast includes John Legend, Rosemarie DeWitt, Finn Wittrock, and J. K. Simmons.</p>"
+}

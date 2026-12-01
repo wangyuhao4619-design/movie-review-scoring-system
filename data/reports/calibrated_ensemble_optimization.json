@@ -1,0 +1,191 @@
+{
+  "previous_version": "20261129T224721_polarity_multiclass",
+  "baseline_validation": {
+    "review_mae": 0.752233804396222,
+    "movie_mae": 0.19817292964052546,
+    "macro_f1": 0.36869384615484735,
+    "log_loss": 1.3575126160685274,
+    "mean_bias": -0.10382035080625887
+  },
+  "protocol": "Uses training-only 5-fold movie-grouped OOF calibration and training-only ordinal ridge. Only validation is used to select blend weights. No test read. Require review MAE improvement, movie MAE and absolute mean bias no worse, 7 known directions correct. Minimize review MAE + 0.25 movie MAE. Multiple experiments on 2 validation movies can overfit; new independent films required.",
+  "candidates": [
+    {
+      "ridge_alpha": 1.0,
+      "calibrator_C": 0.01,
+      "ridge_weight": 0.1,
+      "calibration_weight": 0.25,
+      "review_mae": 0.7527032005667096,
+      "movie_mae": 0.19734043121129297,
+      "macro_f1": 0.3694965445292781,
+      "log_loss": 1.3472685020962532,
+      "mean_bias": -0.10046388394189479,
+      "diagnostic_correct": 7
+    },
+    {
+      "ridge_alpha": 1.0,
+      "calibrator_C": 0.01,
+      "ridge_weight": 0.1,
+      "calibration_weight": 0.5,
+      "review_mae": 0.7552622278428837,
+      "movie_mae": 0.1987989071953773,
+      "macro_f1": 0.3616685803430406,
+      "log_loss": 1.338030045950738,
+      "mean_bias": -0.09364447634864705,
+      "diagnostic_correct": 7
+    },
+    {
+      "ridge_alpha": 1.0,
+      "calibrator_C": 0.01,
+      "ridge_weight": 0.1,
+      "calibration_weight": 0.75,
+      "review_mae": 0.7582323415417435,
+      "movie_mae": 0.20025738317946207,
+      "macro_f1": 0.3588105065435194,
+      "log_loss": 1.333244079632993,
+      "mean_bias": -0.08682506875539935,
+      "diagnostic_correct": 7
+    },
+    {
+      "ridge_alpha": 1.0,
+      "calibrator_C": 0.01,
+      "ridge_weight": 0.25,
+      "calibration_weight": 0.25,
+      "review_mae": 0.7507791564155636,
+      "movie_mae": 0.1939039695913174,
+      "macro_f1": 0.3668638048928002,
+      "log_loss": 1.355513485648551,
+      "mean_bias": -0.10565829503522031,
+      "diagnostic_correct": 7
+    },
+    {
+      "ridge_alpha": 1.0,
+      "calibrator_C": 0.01,
+      "ridge_weight": 0.25,
+      "calibration_weight": 0.5,
+      "review_mae": 0.753334480304138,
+      "movie_mae": 0.1953624455754015,
+      "macro_f1": 0.36329172680929617,
+      "log_loss": 1.344900427568958,
+      "mean_bias": -0.09883888744197274,
+      "diagnostic_correct": 7
+    },
+    {
+      "ridge_alpha": 1.0,
+      "calibrator_C": 0.01,
+      "ridge_weight": 0.25,
+      "calibration_weight": 0.75,
+      "review_mae": 0.7562316867696098,
+      "movie_mae": 0.19682092155948627,
+      "macro_f1": 0.35950035353785365,
+      "log_loss": 1.3390474317215735,
+      "mean_bias": -0.092019479848725,
+      "diagnostic_correct": 7
+    },
+    {
+      "ridge_alpha": 1.0,
+      "calibrator_C": 0.01,
+      "ridge_weight": 0.5,
+      "calibration_weight": 0.25,
+      "review_mae": 0.7500071604857088,
+      "movie_mae": 0.18817653355802433,
+      "macro_f1": 0.3634992437801592,
+      "log_loss": 1.37795199197127,
+      "mean_bias": -0.11431564685742981,
+      "diagnostic_correct": 7
+    },
+    {
+      "ridge_alpha": 1.0,
+      "calibrator_C": 0.01,
+      "ridge_weight": 0.5,
+      "calibration_weight": 0.5,
+      "review_mae": 0.7524426764322819,
+      "movie_mae": 0.18963500954210888,
+      "macro_f1": 0.35666746693456675,
+      "log_loss": 1.364511720134792,
+      "mean_bias": -0.1074962392641821,
+      "diagnostic_correct": 7
+    },
+    {
+      "ridge_alpha": 0.1,
+      "calibrator_C": 0.01,
+      "ridge_weight": 0.15032225180821623,
+      "calibration_weight": 0.2505916368320296,
+      "review_mae": 0.7505420840088372,
+      "movie_mae": 0.19128727477888807,
+      "macro_f1": 0.36593828296182573,
+      "log_loss": 1.3575126160819881,
+      "mean_bias": -0.10222415870437354,
+      "diagnostic_correct": 7,
+      "weight_selection": "constrained validation optimization"
+    },
+    {
+      "ridge_alpha": 1.0,
+      "calibrator_C": 0.01,
+      "ridge_weight": 0.2624939541457691,
+      "calibration_weight": 0.3332404583720332,
+      "review_mae": 0.7514841003515337,
+      "movie_mae": 0.19410335313638516,
+      "macro_f1": 0.3648898541906363,
+      "log_loss": 1.352199812194663,
+      "mean_bias": -0.1038203508064317,
+      "diagnostic_correct": 7,
+      "weight_selection": "constrained validation optimization"
+    }
+  ],
+  "candidate_version": "20261130T102907_calibrated_ordinal_ensemble",
+  "selected": {
+    "ridge_alpha": 0.1,
+    "calibrator_C": 0.01,
+    "ridge_weight": 0.15032225180821623,
+    "calibration_weight": 0.2505916368320296,
+    "review_mae": 0.7505420840088372,
+    "movie_mae": 0.19128727477888807,
+    "macro_f1": 0.36593828296182573,
+    "log_loss": 1.3575126160819881,
+    "mean_bias": -0.10222415870437354,
+    "diagnostic_correct": 7,
+    "weight_selection": "constrained validation optimization"
+  },
+  "pair_predictions": [
+    [
+      2.473072378040282,
+      4.126305967126689
+    ],
+    [
+      3.138718970241128,
+      4.681659555291689
+    ],
+    [
+      2.2437875321085907,
+      3.2875539453237197
+    ],
+    [
+      1.5498866638672015,
+      3.6795985646291545
+    ],
+    [
+      3.2448289380804844,
+      4.168249389713051
+    ],
+    [
+      2.4355721629558196,
+      3.3862793397250814
+    ],
+    [
+      3.0188467897244795,
+      3.487512094079464
+    ]
+  ],
+  "deployed": true,
+  "probability_validation_rows": 4285,
+  "user_pair_after": [
+    {
+      "expected_rating": 3.142992468669745,
+      "text_index": 53.57481171674362
+    },
+    {
+      "expected_rating": 3.558356644258147,
+      "text_index": 63.95891610645368
+    }
+  ]
+}

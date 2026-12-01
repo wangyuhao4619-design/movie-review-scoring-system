@@ -1,0 +1,24 @@
+@startuml
+left to right direction
+skinparam defaultFontName Microsoft YaHei
+actor 分析用户 as User
+actor "数据与模型维护者" as Maintainer
+rectangle "影视评论自动评分系统" {
+usecase "UC01 分析单条评论" as U1
+usecase "UC02 批量分析评论" as U2
+usecase "UC03 查看作品口碑" as U3
+usecase "UC04 导出分析结果" as U4
+usecase "UC05 采集允许使用的评论" as U5
+usecase "UC06 整理训练数据" as U6
+usecase "UC07 训练并登记模型" as U7
+usecase "UC08 评估与启用模型" as U8
+}
+User -- U1
+User -- U2
+User -- U3
+User -- U4
+Maintainer -- U5
+Maintainer -- U6
+Maintainer -- U7
+Maintainer -- U8
+@enduml

@@ -1,0 +1,123 @@
+{
+  "model_version": "20261129T142204Z_logreg_C2",
+  "selected_model": "logreg_C2",
+  "validation_comparison": [
+    {
+      "model": "logreg_C0.5",
+      "validation_five_star_macro_f1": 0.3474671021717278,
+      "fit_seconds": 1.0,
+      "warnings": []
+    },
+    {
+      "model": "logreg_C2",
+      "validation_five_star_macro_f1": 0.35840716677410195,
+      "fit_seconds": 1.4369999999998981,
+      "warnings": []
+    },
+    {
+      "model": "naive_bayes",
+      "validation_five_star_macro_f1": 0.3280990396877316,
+      "fit_seconds": 0.016000000000531145,
+      "warnings": []
+    }
+  ],
+  "test_rows": 4285,
+  "five_star_mae": 0.7897741687747647,
+  "five_star_macro_f1": 0.2986299727067955,
+  "sentiment_macro_f1": 0.44209758623499384,
+  "classification_report": {
+    "1": {
+      "precision": 0.07194244604316546,
+      "recall": 0.5,
+      "f1-score": 0.12578616352201258,
+      "support": 60.0
+    },
+    "2": {
+      "precision": 0.10112359550561797,
+      "recall": 0.13138686131386862,
+      "f1-score": 0.11428571428571428,
+      "support": 137.0
+    },
+    "3": {
+      "precision": 0.3728813559322034,
+      "recall": 0.37606837606837606,
+      "f1-score": 0.37446808510638296,
+      "support": 1053.0
+    },
+    "4": {
+      "precision": 0.5450516986706057,
+      "recall": 0.3771078180889116,
+      "f1-score": 0.4457867713681667,
+      "support": 1957.0
+    },
+    "5": {
+      "precision": 0.39952904238618525,
+      "recall": 0.47217068645640076,
+      "f1-score": 0.4328231292517007,
+      "support": 1078.0
+    },
+    "accuracy": 0.39463243873979,
+    "macro avg": {
+      "precision": 0.29810562770755555,
+      "recall": 0.3713467483855114,
+      "f1-score": 0.2986299727067955,
+      "support": 4285.0
+    },
+    "weighted avg": {
+      "precision": 0.4453145925633962,
+      "recall": 0.39463243873979,
+      "f1-score": 0.4099200119454656,
+      "support": 4285.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      30,
+      7,
+      12,
+      4,
+      7
+    ],
+    [
+      35,
+      18,
+      48,
+      23,
+      13
+    ],
+    [
+      120,
+      61,
+      396,
+      289,
+      187
+    ],
+    [
+      145,
+      61,
+      455,
+      738,
+      558
+    ],
+    [
+      87,
+      31,
+      151,
+      300,
+      509
+    ]
+  ],
+  "baseline_majority_star_macro_f1": 0.12540852290932394,
+  "baseline_mean_star_mae": 0.9071761960326721,
+  "movie_mean_star_mae": 0.5074213207090663,
+  "test_movies": 2,
+  "total_seconds": 8.42199999999957,
+  "data_hashes": {
+    "train": "6c8ce9805f4bf2dc2f4c1b7c1a45dcc490f83424875c6287b3ae910bd529b674",
+    "validation": "5d88388b9d7f23dea2b98e23753d867bd613ef18b83954931a6ceb6f95588dfc",
+    "test": "651a67bf38311bf91972fc158f43c277c82847a95d184f8ac4b8a741a60ff805"
+  },
+  "sklearn": "1.9.1",
+  "python": "3.12.14",
+  "limitations": "14 movies from partial source download; 2 test movies; star-derived weak labels; manual review not completed. BERT not trained."
+}

@@ -1,0 +1,557 @@
+{
+  "model_version": "20261130T124336_semantic_rebuilt",
+  "baseline_version": "20261130T102907_calibrated_ordinal_ensemble",
+  "baseline_validation": {
+    "mae": 0.7588191879980302,
+    "movie_mae": 0.3216141391244097,
+    "macro_f1": 0.38164597628303837,
+    "bias": -0.14342235722590277,
+    "log_loss": 1.331156363581008
+  },
+  "retrained_statistical_validation": {
+    "mae": 0.732045293228009,
+    "movie_mae": 0.27969483926844046,
+    "macro_f1": 0.4030141688220571,
+    "bias": -0.1267774413369609,
+    "log_loss": 1.3168271230054478
+  },
+  "review_candidates": [
+    {
+      "statistical_branch": "previous",
+      "semantic_weight": 0.25,
+      "temperature": 1.0,
+      "mae": 0.7365094470939825,
+      "movie_mae": 0.293871642086994,
+      "macro_f1": 0.4026427611615479,
+      "bias": -0.11777740613242443,
+      "log_loss": 1.2829977750886887,
+      "known_directions": 3
+    },
+    {
+      "statistical_branch": "previous",
+      "semantic_weight": 0.5,
+      "temperature": 1.0,
+      "mae": 0.7328233469480279,
+      "movie_mae": 0.2661291450495784,
+      "macro_f1": 0.41081599487801623,
+      "bias": -0.09213245503894615,
+      "log_loss": 1.2727496211956084,
+      "known_directions": 3
+    },
+    {
+      "statistical_branch": "previous",
+      "semantic_weight": 0.75,
+      "temperature": 1.0,
+      "mae": 0.7482467421802435,
+      "movie_mae": 0.23838664801216236,
+      "macro_f1": 0.4069863865690987,
+      "bias": -0.0664875039454678,
+      "log_loss": 1.2984184772095568,
+      "known_directions": 3
+    },
+    {
+      "statistical_branch": "previous",
+      "semantic_weight": 1.0,
+      "temperature": 1.0,
+      "mae": 0.7797038455760474,
+      "movie_mae": 0.21064415097474704,
+      "macro_f1": 0.4033924955032636,
+      "bias": -0.04084255285198947,
+      "log_loss": 1.40177277220447,
+      "known_directions": 3
+    },
+    {
+      "statistical_branch": "previous",
+      "semantic_weight": 0.25,
+      "temperature": 1.5,
+      "mae": 0.7392688117387685,
+      "movie_mae": 0.3052202139584817,
+      "macro_f1": 0.40042809262943724,
+      "bias": -0.12929983056084424,
+      "log_loss": 1.2870055112213914,
+      "known_directions": 3
+    },
+    {
+      "statistical_branch": "previous",
+      "semantic_weight": 0.5,
+      "temperature": 1.5,
+      "mae": 0.7335158017405633,
+      "movie_mae": 0.28882628879255334,
+      "macro_f1": 0.4089095103442556,
+      "bias": -0.11517730389578569,
+      "log_loss": 1.2700941127621346,
+      "known_directions": 3
+    },
+    {
+      "statistical_branch": "previous",
+      "semantic_weight": 0.75,
+      "temperature": 1.5,
+      "mae": 0.74238977735314,
+      "movie_mae": 0.27243236362662515,
+      "macro_f1": 0.4130733103344998,
+      "bias": -0.10105477723072714,
+      "log_loss": 1.2754435668829789,
+      "known_directions": 3
+    },
+    {
+      "statistical_branch": "previous",
+      "semantic_weight": 1.0,
+      "temperature": 1.5,
+      "mae": 0.7655418804319375,
+      "movie_mae": 0.25603843846069685,
+      "macro_f1": 0.4033924955032636,
+      "bias": -0.0869322505656686,
+      "log_loss": 1.3116724414352532,
+      "known_directions": 3
+    },
+    {
+      "statistical_branch": "previous",
+      "semantic_weight": 0.25,
+      "temperature": 2.0,
+      "mae": 0.7430194092847332,
+      "movie_mae": 0.3155769466943486,
+      "macro_f1": 0.39827133672563,
+      "bias": -0.1411769464249964,
+      "log_loss": 1.293756845726401,
+      "known_directions": 3
+    },
+    {
+      "statistical_branch": "previous",
+      "semantic_weight": 0.5,
+      "temperature": 2.0,
+      "mae": 0.738327148080201,
+      "movie_mae": 0.3095397542642875,
+      "macro_f1": 0.4105402472778212,
+      "bias": -0.13893153562409008,
+      "log_loss": 1.2797107452559666,
+      "known_directions": 3
+    },
+    {
+      "statistical_branch": "previous",
+      "semantic_weight": 0.75,
+      "temperature": 2.0,
+      "mae": 0.7449401089577353,
+      "movie_mae": 0.3035025618342265,
+      "macro_f1": 0.4121878104494942,
+      "bias": -0.13668612482318374,
+      "log_loss": 1.2834802497204059,
+      "known_directions": 3
+    },
+    {
+      "statistical_branch": "previous",
+      "semantic_weight": 1.0,
+      "temperature": 2.0,
+      "mae": 0.7643059691608923,
+      "movie_mae": 0.2974653694041657,
+      "macro_f1": 0.4033924955032636,
+      "bias": -0.1344407140222774,
+      "log_loss": 1.3077901884138878,
+      "known_directions": 3
+    },
+    {
+      "statistical_branch": "previous",
+      "semantic_weight": 0.25,
+      "temperature": 3.0,
+      "mae": 0.7500636147908772,
+      "movie_mae": 0.3307975277763283,
+      "macro_f1": 0.39335104875532956,
+      "bias": -0.16009238102661943,
+      "log_loss": 1.3063233641242735,
+      "known_directions": 3
+    },
+    {
+      "statistical_branch": "previous",
+      "semantic_weight": 0.5,
+      "temperature": 3.0,
+      "mae": 0.752265573631903,
+      "movie_mae": 0.33998091642824696,
+      "macro_f1": 0.4049339716442562,
+      "bias": -0.17676240482733616,
+      "log_loss": 1.303258902747171,
+      "known_directions": 3
+    },
+    {
+      "statistical_branch": "previous",
+      "semantic_weight": 0.75,
+      "temperature": 3.0,
+      "mae": 0.7657314496497777,
+      "movie_mae": 0.34916430508016527,
+      "macro_f1": 0.4096520621613006,
+      "bias": -0.19343242862805282,
+      "log_loss": 1.3163369697073934,
+      "known_directions": 3
+    },
+    {
+      "statistical_branch": "previous",
+      "semantic_weight": 1.0,
+      "temperature": 3.0,
+      "mae": 0.7892214588898594,
+      "movie_mae": 0.36082313139589833,
+      "macro_f1": 0.4033924955032636,
+      "bias": -0.21010245242876954,
+      "log_loss": 1.346505521956651,
+      "known_directions": 3
+    },
+    {
+      "statistical_branch": "retrained",
+      "semantic_weight": 0.25,
+      "temperature": 1.0,
+      "mae": 0.7211985947427907,
+      "movie_mae": 0.2624321671950172,
+      "macro_f1": 0.409585668860878,
+      "bias": -0.10529371921571806,
+      "log_loss": 1.2769427355902996,
+      "known_directions": 3
+    },
+    {
+      "statistical_branch": "retrained",
+      "semantic_weight": 0.5,
+      "temperature": 1.0,
+      "mae": 0.7266545977319768,
+      "movie_mae": 0.24516949512159406,
+      "macro_f1": 0.41120371108776704,
+      "bias": -0.08380999709447519,
+      "log_loss": 1.2738555211181901,
+      "known_directions": 3
+    },
+    {
+      "statistical_branch": "retrained",
+      "semantic_weight": 0.75,
+      "temperature": 1.0,
+      "mae": 0.7467040113580755,
+      "movie_mae": 0.22790682304817053,
+      "macro_f1": 0.409824625691957,
+      "bias": -0.06232627497323233,
+      "log_loss": 1.3042795793501498,
+      "known_directions": 3
+    },
+    {
+      "statistical_branch": "retrained",
+      "semantic_weight": 1.0,
+      "temperature": 1.0,
+      "mae": 0.7797038455760474,
+      "movie_mae": 0.21064415097474704,
+      "macro_f1": 0.4033924955032636,
+      "bias": -0.04084255285198947,
+      "log_loss": 1.40177277220447,
+      "known_directions": 3
+    },
+    {
+      "statistical_branch": "retrained",
+      "semantic_weight": 0.25,
+      "temperature": 1.5,
+      "mae": 0.7224474164451364,
+      "movie_mae": 0.27378073906650463,
+      "macro_f1": 0.40698197544216425,
+      "bias": -0.11681614364413784,
+      "log_loss": 1.2745089412165087,
+      "known_directions": 3
+    },
+    {
+      "statistical_branch": "retrained",
+      "semantic_weight": 0.5,
+      "temperature": 1.5,
+      "mae": 0.7250517944799053,
+      "movie_mae": 0.26786663886456863,
+      "macro_f1": 0.411649705814692,
+      "bias": -0.10685484595131474,
+      "log_loss": 1.262206719299008,
+      "known_directions": 3
+    },
+    {
+      "statistical_branch": "retrained",
+      "semantic_weight": 0.75,
+      "temperature": 1.5,
+      "mae": 0.7396990041810881,
+      "movie_mae": 0.2619525386626326,
+      "macro_f1": 0.41135517695345103,
+      "bias": -0.09689354825849168,
+      "log_loss": 1.2725657364104048,
+      "known_directions": 3
+    },
+    {
+      "statistical_branch": "retrained",
+      "semantic_weight": 1.0,
+      "temperature": 1.5,
+      "mae": 0.7655418804319375,
+      "movie_mae": 0.25603843846069685,
+      "macro_f1": 0.4033924955032636,
+      "bias": -0.0869322505656686,
+      "log_loss": 1.3116724414352532,
+      "known_directions": 3
+    },
+    {
+      "statistical_branch": "retrained",
+      "semantic_weight": 0.25,
+      "temperature": 2.0,
+      "mae": 0.7245056816957061,
+      "movie_mae": 0.28413747180237187,
+      "macro_f1": 0.40650823182634993,
+      "bias": -0.12869325950829005,
+      "log_loss": 1.2771763685476634,
+      "known_directions": 3
+    },
+    {
+      "statistical_branch": "retrained",
+      "semantic_weight": 0.5,
+      "temperature": 2.0,
+      "mae": 0.72711401409726,
+      "movie_mae": 0.28858010433630293,
+      "macro_f1": 0.4146570455030928,
+      "bias": -0.13060907767961916,
+      "log_loss": 1.2665713796822073,
+      "known_directions": 3
+    },
+    {
+      "statistical_branch": "retrained",
+      "semantic_weight": 0.75,
+      "temperature": 2.0,
+      "mae": 0.7404522209052258,
+      "movie_mae": 0.2930227368702343,
+      "macro_f1": 0.41078965785425964,
+      "bias": -0.1325248958509483,
+      "log_loss": 1.276248398017414,
+      "known_directions": 3
+    },
+    {
+      "statistical_branch": "retrained",
+      "semantic_weight": 1.0,
+      "temperature": 2.0,
+      "mae": 0.7643059691608923,
+      "movie_mae": 0.2974653694041657,
+      "macro_f1": 0.4033924955032636,
+      "bias": -0.1344407140222774,
+      "log_loss": 1.3077901884138878,
+      "known_directions": 3
+    },
+    {
+      "statistical_branch": "retrained",
+      "semantic_weight": 0.25,
+      "temperature": 3.0,
+      "mae": 0.7289586044338842,
+      "movie_mae": 0.29935805288435136,
+      "macro_f1": 0.40585798635999526,
+      "bias": -0.14760869410991306,
+      "log_loss": 1.2853299551005544,
+      "known_directions": 3
+    },
+    {
+      "statistical_branch": "retrained",
+      "semantic_weight": 0.5,
+      "temperature": 3.0,
+      "mae": 0.7368274430032993,
+      "movie_mae": 0.31902126650026225,
+      "macro_f1": 0.4108247856946412,
+      "bias": -0.16843994688286518,
+      "log_loss": 1.2845836826534842,
+      "known_directions": 3
+    },
+    {
+      "statistical_branch": "retrained",
+      "semantic_weight": 0.75,
+      "temperature": 3.0,
+      "mae": 0.7573740131469199,
+      "movie_mae": 0.33868448011617297,
+      "macro_f1": 0.41403041279966135,
+      "bias": -0.18927119965581737,
+      "log_loss": 1.3047303724939738,
+      "known_directions": 3
+    },
+    {
+      "statistical_branch": "retrained",
+      "semantic_weight": 1.0,
+      "temperature": 3.0,
+      "mae": 0.7892214588898594,
+      "movie_mae": 0.36082313139589833,
+      "macro_f1": 0.4033924955032636,
+      "bias": -0.21010245242876954,
+      "log_loss": 1.346505521956651,
+      "known_directions": 3
+    }
+  ],
+  "selected": {
+    "statistical_branch": "retrained",
+    "semantic_weight": 0.25,
+    "temperature": 1.0,
+    "mae": 0.7211985947427907,
+    "movie_mae": 0.2624321671950172,
+    "macro_f1": 0.409585668860878,
+    "bias": -0.10529371921571806,
+    "log_loss": 1.2769427355902996,
+    "known_directions": 3
+  },
+  "movie_calibration_trials": [
+    {
+      "strength": 0.0001,
+      "blend": 0.5,
+      "movie_mae": 0.19362323996992598
+    },
+    {
+      "strength": 0.0001,
+      "blend": 1.0,
+      "movie_mae": 0.17379581659935103
+    },
+    {
+      "strength": 0.001,
+      "blend": 0.5,
+      "movie_mae": 0.19313703095630813
+    },
+    {
+      "strength": 0.001,
+      "blend": 1.0,
+      "movie_mae": 0.1721232273054632
+    },
+    {
+      "strength": 0.01,
+      "blend": 0.5,
+      "movie_mae": 0.19476088186693685
+    },
+    {
+      "strength": 0.01,
+      "blend": 1.0,
+      "movie_mae": 0.16638673560843556
+    },
+    {
+      "strength": 0.1,
+      "blend": 0.5,
+      "movie_mae": 0.2301695201619312
+    },
+    {
+      "strength": 0.1,
+      "blend": 1.0,
+      "movie_mae": 0.19790687312884508
+    }
+  ],
+  "aggregation_calibration": {
+    "strength": 0.01,
+    "blend": 1.0,
+    "movie_mae": 0.16638673560843556
+  },
+  "validation_movies": [
+    {
+      "work_id": "dmsc_180fd94f58ee",
+      "actual_stars": 3.8786453433678267,
+      "applied": true,
+      "expected_rating": 3.873532369443549,
+      "raw_expected_rating": 3.668212522918483,
+      "estimated_star_distribution": [
+        0.04942767124365461,
+        0.026957392311025657,
+        0.2026526551719203,
+        0.4425794583049152,
+        0.2783828229684843
+      ],
+      "prediction_distribution_residual": 0.01712078880292819,
+      "method": "regularized_soft_label_shift"
+    },
+    {
+      "work_id": "dmsc_62bc2287c7b4",
+      "actual_stars": 4.016918967052538,
+      "applied": true,
+      "expected_rating": 3.8311828585216556,
+      "raw_expected_rating": 3.6332437894206047,
+      "estimated_star_distribution": [
+        0.06984834652418696,
+        0.054693056700728285,
+        0.1851475863817139,
+        0.3550494125159841,
+        0.3352615978773867
+      ],
+      "prediction_distribution_residual": 0.008390686836411629,
+      "method": "regularized_soft_label_shift"
+    },
+    {
+      "work_id": "dmsc_c64dec4fe4a2",
+      "actual_stars": 2.4024024024024024,
+      "applied": true,
+      "expected_rating": 2.304159554728455,
+      "raw_expected_rating": 2.740542719068488,
+      "estimated_star_distribution": [
+        0.4160381397855449,
+        0.19592742359052856,
+        0.16519656060678223,
+        0.11351249414421571,
+        0.10932538187292866
+      ],
+      "prediction_distribution_residual": 0.006099637437175543,
+      "method": "regularized_soft_label_shift"
+    },
+    {
+      "work_id": "dmsc_dfc17491f455",
+      "actual_stars": 3.270648623425105,
+      "applied": true,
+      "expected_rating": 3.3875590156473177,
+      "raw_expected_rating": 3.3853854281265994,
+      "estimated_star_distribution": [
+        0.08935037017281319,
+        0.1664798044531011,
+        0.24406443880769918,
+        0.26747121268672797,
+        0.23263417387965857
+      ],
+      "prediction_distribution_residual": 0.006526804404496503,
+      "method": "regularized_soft_label_shift"
+    },
+    {
+      "work_id": "dmsc_eba131e95324",
+      "actual_stars": 3.4724556489262373,
+      "applied": true,
+      "expected_rating": 3.0465242932353798,
+      "raw_expected_rating": 3.207279932400008,
+      "estimated_star_distribution": [
+        0.08993653846997553,
+        0.2176332625532589,
+        0.3459276644862194,
+        0.24897443625250307,
+        0.09752809823804315
+      ],
+      "prediction_distribution_residual": 0.007552976295197698,
+      "method": "regularized_soft_label_shift"
+    }
+  ],
+  "calibration_source_sha256": "753ad16c15b70858071c5c3666660421e5853fe096608f0f13178f25bf7e4399",
+  "protocol": "Fine-tune on18 training movies, choose checkpoint/temperature/blend on5 validation movies. Extra calibration comments are not fine-tuning examples. Test text hashes used only for preprocessing duplicate exclusions; no test labels used for fitting or selection. Old test is reused comparison; new3 movies untouched by model selection.",
+  "deployed": true,
+  "validation_probability_rows_checked": 7137,
+  "deployment_validation": {
+    "mae": 0.7211985947427907,
+    "movie_mae": 0.2624321671950172,
+    "macro_f1": 0.409585668860878,
+    "bias": -0.10529371921571806,
+    "log_loss": 1.2769427355902996
+  },
+  "user_pair_after": [
+    {
+      "text": "剧情足够真诚,但演员表现力欠佳",
+      "expected_rating": 3.874216023749461,
+      "text_index": 71.85540059373653,
+      "sentiment": "正面",
+      "p_negative": 0.08348579300743728,
+      "p_neutral": 0.16159501837079707,
+      "p_positive": 0.7549191886217659,
+      "p1": 0.02182370193346992,
+      "p2": 0.06166209107396735,
+      "p3": 0.16159501837079707,
+      "p4": 0.5303128585531638,
+      "p5": 0.22460633006860203,
+      "model_version": "20261130T124336_semantic_rebuilt",
+      "data_version": "541402015d4d"
+    },
+    {
+      "text": "剧情足够真诚,演员表现力优秀",
+      "expected_rating": 4.1313571862536556,
+      "text_index": 78.28392965634139,
+      "sentiment": "正面",
+      "p_negative": 0.06842365748214783,
+      "p_neutral": 0.053993467250447055,
+      "p_positive": 0.8775828752674051,
+      "p1": 0.013184039074522985,
+      "p2": 0.055239618407624855,
+      "p3": 0.053993467250447055,
+      "p4": 0.5422008677244837,
+      "p5": 0.3353820075429213,
+      "model_version": "20261130T124336_semantic_rebuilt",
+      "data_version": "541402015d4d"
+    }
+  ]
+}

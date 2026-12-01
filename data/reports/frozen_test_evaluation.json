@@ -1,0 +1,42 @@
+{
+  "evaluated_at": "2026-11-30T04:45:56.255981+00:00",
+  "model_version": "20261130T124336_semantic_rebuilt",
+  "model_sha256": "b1db1c7aef60a7b4db996f53cc41b7603dbfe96d485110129d84431ba6079738",
+  "test_sha256": "651a67bf38311bf91972fc158f43c277c82847a95d184f8ac4b8a741a60ff805",
+  "test_rows": 4285,
+  "movies": [
+    {
+      "work_name": "美国队长3",
+      "n": 2142,
+      "actual_mean_stars": 3.828197945845005,
+      "predicted_mean_stars": 3.661263316347381,
+      "raw_predicted_mean_stars": 3.532546070964904,
+      "movie_calibration_applied": true,
+      "actual_ten_point": 7.65639589169001,
+      "predicted_ten_point": 7.322526632694762,
+      "signed_error_ten_point": -0.33386925899524744,
+      "actual_index": 70.70494864612512,
+      "predicted_index": 66.53158290868453,
+      "review_star_mae": 0.7317439573939961
+    },
+    {
+      "work_name": "钢铁侠1",
+      "n": 2143,
+      "actual_mean_stars": 3.971535230984601,
+      "predicted_mean_stars": 3.8291992828590784,
+      "raw_predicted_mean_stars": 3.638842646540801,
+      "movie_calibration_applied": true,
+      "actual_ten_point": 7.943070461969202,
+      "predicted_ten_point": 7.658398565718157,
+      "signed_error_ten_point": -0.2846718962510453,
+      "actual_index": 74.28838077461502,
+      "predicted_index": 70.72998207147695,
+      "review_star_mae": 0.6908600489475054
+    }
+  ],
+  "review_star_mae": 0.7112972325863346,
+  "five_star_macro_f1": 0.31943067511606926,
+  "movie_mean_star_mae": 0.15463528881157318,
+  "protocol": "Frozen current model evaluated without fitting, parameter changes or selection. The same test set was previously evaluated for the baseline; this is a model-version comparison, not a newly collected blind test.",
+  "actual_score_definition": "Arithmetic mean of user_rating in the exact test subset. Ten-point score = 2 * mean stars. Index = 25 * (mean stars - 1). These sample means are not the current platform-wide official movie ratings. If enabled, movie prediction uses held-out-data distribution calibration; raw individual averages are reported separately."
+}

@@ -1,0 +1,49 @@
+{
+  "type": "standard",
+  "title": "Monkey King: Hero Is Back",
+  "displaytitle": "<i>Monkey King: Hero Is Back</i>",
+  "namespace": {
+    "id": 0,
+    "text": ""
+  },
+  "wikibase_item": "Q19855255",
+  "titles": {
+    "canonical": "Monkey_King:_Hero_Is_Back",
+    "normalized": "Monkey King: Hero Is Back",
+    "display": "<i>Monkey King: Hero Is Back</i>"
+  },
+  "pageid": 47285272,
+  "thumbnail": {
+    "source": "https://upload.wikimedia.org/wikipedia/en/1/13/Monkey_King_Hero_is_Back_Chinese_film_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "width": 266,
+    "height": 373
+  },
+  "originalimage": {
+    "source": "https://upload.wikimedia.org/wikipedia/en/1/13/Monkey_King_Hero_is_Back_Chinese_film_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "width": 266,
+    "height": 373
+  },
+  "lang": "en",
+  "dir": "ltr",
+  "revision": "1382238770",
+  "tid": "e0515e68-d20e-11f1-bba4-1921de30d18b",
+  "timestamp": "2026-10-27T14:01:16Z",
+  "description": "2015 Chinese computer-animated film",
+  "description_source": "local",
+  "content_urls": {
+    "desktop": {
+      "page": "https://en.wikipedia.org/wiki/Monkey_King%3A_Hero_Is_Back",
+      "revisions": "https://en.wikipedia.org/wiki/Monkey_King%3A_Hero_Is_Back?action=history",
+      "edit": "https://en.wikipedia.org/wiki/Monkey_King%3A_Hero_Is_Back?action=edit",
+      "talk": "https://en.wikipedia.org/wiki/Talk:Monkey_King%3A_Hero_Is_Back"
+    },
+    "mobile": {
+      "page": "https://en.wikipedia.org/wiki/Monkey_King%3A_Hero_Is_Back",
+      "revisions": "https://en.wikipedia.org/wiki/Special:History/Monkey_King%3A_Hero_Is_Back",
+      "edit": "https://en.wikipedia.org/wiki/Monkey_King%3A_Hero_Is_Back?action=edit",
+      "talk": "https://en.wikipedia.org/wiki/Talk:Monkey_King%3A_Hero_Is_Back"
+    }
+  },
+  "extract": "Monkey King: Hero Is Back is a 2015 Chinese computer-animated fantasy adventure film written and directed by Tian Xiaopeng in his directorial debut. The film was released on 10 July 2015, and became the highest-grossing animated film in China until it was surpassed by the 2016 films Zootopia and Kung Fu Panda 3.",
+  "extract_html": "<p><i><b>Monkey King: Hero Is Back</b></i> is a 2015 Chinese computer-animated fantasy adventure film written and directed by Tian Xiaopeng in his directorial debut. The film was released on 10 July 2015, and became the highest-grossing animated film in China until it was surpassed by the 2016 films <i>Zootopia</i> and <i>Kung Fu Panda 3</i>.</p>"
+}

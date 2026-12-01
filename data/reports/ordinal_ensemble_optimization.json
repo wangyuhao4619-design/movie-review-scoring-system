@@ -1,0 +1,135 @@
+{
+  "previous_version": "20261129T224721_polarity_multiclass",
+  "baseline_validation": {
+    "review_mae": 0.752233804396222,
+    "movie_mae": 0.19817292964052546,
+    "macro_f1": 0.36869384615484735,
+    "log_loss": 1.3575126160685274,
+    "mean_bias": -0.10382035080625887
+  },
+  "selection_rule": "Validation only, no test read. Require review MAE improvement, movie MAE and absolute mean bias no worse, and all 7 known diagnostic directions correct. Minimize review MAE + 0.25 movie MAE. Ordinal cumulative probabilities use squared loss and monotonic projection; no independent probability calibration claim.",
+  "candidates": [
+    {
+      "alpha": 0.1,
+      "weight": 0.25,
+      "review_mae": 0.7484748204600968,
+      "movie_mae": 0.18429011738593126,
+      "macro_f1": 0.3629131884856071,
+      "log_loss": 1.391898216950846,
+      "mean_bias": -0.11253388768978383,
+      "diagnostic_correct": 7
+    },
+    {
+      "alpha": 0.1,
+      "weight": 0.5,
+      "review_mae": 0.7581209986265025,
+      "movie_mae": 0.1704073051313364,
+      "macro_f1": 0.3597684375049226,
+      "log_loss": 1.46538570191426,
+      "mean_bias": -0.12124742457330887,
+      "diagnostic_correct": 7
+    },
+    {
+      "alpha": 0.1,
+      "weight": 1.0,
+      "review_mae": 0.8141194276755863,
+      "movie_mae": 0.14264168062214733,
+      "macro_f1": 0.33366690856943126,
+      "log_loss": 7.318230154479692,
+      "mean_bias": -0.13867449834035886,
+      "diagnostic_correct": 7
+    },
+    {
+      "alpha": 1.0,
+      "weight": 0.25,
+      "review_mae": 0.7485452601430028,
+      "movie_mae": 0.19244549360723262,
+      "macro_f1": 0.3710452121563753,
+      "log_loss": 1.3722268250591554,
+      "mean_bias": -0.11247770262846819,
+      "diagnostic_correct": 7
+    },
+    {
+      "alpha": 1.0,
+      "weight": 0.5,
+      "review_mae": 0.7479808369500203,
+      "movie_mae": 0.18671805757393978,
+      "macro_f1": 0.36771058828902115,
+      "log_loss": 1.399472645877334,
+      "mean_bias": -0.1211350544506776,
+      "diagnostic_correct": 7
+    },
+    {
+      "alpha": 1.0,
+      "weight": 1.0,
+      "review_mae": 0.756703169887528,
+      "movie_mae": 0.1752631855073543,
+      "macro_f1": 0.35706485743876426,
+      "log_loss": 2.85149721520797,
+      "mean_bias": -0.13844975809509633,
+      "diagnostic_correct": 7
+    },
+    {
+      "alpha": 10.0,
+      "weight": 0.25,
+      "review_mae": 0.7542629525640879,
+      "movie_mae": 0.1945185486179104,
+      "macro_f1": 0.36713013959639085,
+      "log_loss": 1.3533615344638803,
+      "mean_bias": -0.10933620925513741,
+      "diagnostic_correct": 7
+    },
+    {
+      "alpha": 10.0,
+      "weight": 0.5,
+      "review_mae": 0.7583424466780014,
+      "movie_mae": 0.19086416759529512,
+      "macro_f1": 0.36151302835370425,
+      "log_loss": 1.356414923534798,
+      "mean_bias": -0.11485206770401599,
+      "diagnostic_correct": 7
+    },
+    {
+      "alpha": 10.0,
+      "weight": 1.0,
+      "review_mae": 0.772515967965369,
+      "movie_mae": 0.18355540555006433,
+      "macro_f1": 0.3311625847062166,
+      "log_loss": 1.4583320522427534,
+      "mean_bias": -0.1258837846017731,
+      "diagnostic_correct": 7
+    },
+    {
+      "alpha": 100.0,
+      "weight": 0.25,
+      "review_mae": 0.7567592913182245,
+      "movie_mae": 0.18630532285617418,
+      "macro_f1": 0.36357299809665977,
+      "log_loss": 1.3528700634527482,
+      "mean_bias": -0.10968481374394896,
+      "diagnostic_correct": 7
+    },
+    {
+      "alpha": 100.0,
+      "weight": 0.5,
+      "review_mae": 0.770166106198189,
+      "movie_mae": 0.174437716071822,
+      "macro_f1": 0.34630415805108616,
+      "log_loss": 1.368582798096919,
+      "mean_bias": -0.11554927668163911,
+      "diagnostic_correct": 7
+    },
+    {
+      "alpha": 100.0,
+      "weight": 1.0,
+      "review_mae": 0.816571227144718,
+      "movie_mae": 0.1507025025031179,
+      "macro_f1": 0.29028719757389965,
+      "log_loss": 1.473508595842096,
+      "mean_bias": -0.12727820255701938,
+      "diagnostic_correct": 7
+    }
+  ],
+  "candidate_version": null,
+  "deployed": false
+}

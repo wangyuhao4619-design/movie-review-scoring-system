@@ -1,0 +1,49 @@
+{
+  "type": "standard",
+  "title": "Captain America: Civil War",
+  "displaytitle": "<i>Captain America: Civil War</i>",
+  "namespace": {
+    "id": 0,
+    "text": ""
+  },
+  "wikibase_item": "Q18407657",
+  "titles": {
+    "canonical": "Captain_America:_Civil_War",
+    "normalized": "Captain America: Civil War",
+    "display": "<i>Captain America: Civil War</i>"
+  },
+  "pageid": 41974496,
+  "thumbnail": {
+    "source": "https://upload.wikimedia.org/wikipedia/en/5/53/Captain_America_Civil_War_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "width": 260,
+    "height": 384
+  },
+  "originalimage": {
+    "source": "https://upload.wikimedia.org/wikipedia/en/5/53/Captain_America_Civil_War_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "width": 260,
+    "height": 384
+  },
+  "lang": "en",
+  "dir": "ltr",
+  "revision": "1388335756",
+  "tid": "ad5bef03-ea8c-11f1-bdec-c7d78ad2c39c",
+  "timestamp": "2026-11-27T18:02:15Z",
+  "description": "2016 Marvel Studios film",
+  "description_source": "local",
+  "content_urls": {
+    "desktop": {
+      "page": "https://en.wikipedia.org/wiki/Captain_America%3A_Civil_War",
+      "revisions": "https://en.wikipedia.org/wiki/Captain_America%3A_Civil_War?action=history",
+      "edit": "https://en.wikipedia.org/wiki/Captain_America%3A_Civil_War?action=edit",
+      "talk": "https://en.wikipedia.org/wiki/Talk:Captain_America%3A_Civil_War"
+    },
+    "mobile": {
+      "page": "https://en.wikipedia.org/wiki/Captain_America%3A_Civil_War",
+      "revisions": "https://en.wikipedia.org/wiki/Special:History/Captain_America%3A_Civil_War",
+      "edit": "https://en.wikipedia.org/wiki/Captain_America%3A_Civil_War?action=edit",
+      "talk": "https://en.wikipedia.org/wiki/Talk:Captain_America%3A_Civil_War"
+    }
+  },
+  "extract": "Captain America: Civil War is a 2016 American superhero film based on the Marvel Comics character Captain America. Produced by Marvel Studios and distributed by Walt Disney Studios Motion Pictures, it is the sequel to Captain America: The First Avenger (2011) and Captain America: The Winter Soldier (2014), and the 13th film in the Marvel Cinematic Universe (MCU). The film was directed by Anthony and Joe Russo from a screenplay by the writing team of Christopher Markus and Stephen McFeely, and stars Chris Evans as Steve Rogers / Captain America alongside an ensemble cast including Robert Downey Jr., Scarlett Johansson, Sebastian Stan, Anthony Mackie, Don Cheadle, Jeremy Renner, Chadwick Boseman, Paul Bettany, Elizabeth Olsen, Paul Rudd, Emily VanCamp, Marisa Tomei, Tom Holland, Frank Grillo, Martin Freeman, William Hurt, and Daniel Brühl. In Captain America: Civil War, disagreement over international oversight of the Avengers fractures the team into two opposing factions—one led by Steve Rogers and the other by Tony Stark (Downey).",
+  "extract_html": "<p><i><b>Captain America: Civil War</b></i> is a 2016 American superhero film based on the Marvel Comics character Captain America. Produced by Marvel Studios and distributed by Walt Disney Studios Motion Pictures, it is the sequel to <i>Captain America: The First Avenger</i> (2011) and <i>Captain America: The Winter Soldier</i> (2014), and the 13th film in the Marvel Cinematic Universe (MCU). The film was directed by Anthony and Joe Russo from a screenplay by the writing team of Christopher Markus and Stephen McFeely, and stars Chris Evans as Steve Rogers / Captain America alongside an ensemble cast including Robert Downey Jr., Scarlett Johansson, Sebastian Stan, Anthony Mackie, Don Cheadle, Jeremy Renner, Chadwick Boseman, Paul Bettany, Elizabeth Olsen, Paul Rudd, Emily VanCamp, Marisa Tomei, Tom Holland, Frank Grillo, Martin Freeman, William Hurt, and Daniel Brühl. In <i>Captain America: Civil War</i>, disagreement over international oversight of the Avengers fractures the team into two opposing factions—one led by Steve Rogers and the other by Tony Stark (Downey).</p>"
+}

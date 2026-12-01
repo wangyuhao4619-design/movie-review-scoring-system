@@ -1,0 +1,291 @@
+{
+  "previous_version": "20261129T142204Z_logreg_C2",
+  "baseline_validation": {
+    "mae": 0.761553481466357,
+    "macro_f1": 0.35840716677410195
+  },
+  "development_pairs_baseline": [
+    {
+      "lower": "这部电影不好看",
+      "higher": "这部电影好看",
+      "lower_stars": 2.725302256280842,
+      "higher_stars": 4.33711387612381,
+      "correct_direction": true
+    },
+    {
+      "lower": "不推荐这部电影",
+      "higher": "推荐这部电影",
+      "lower_stars": 4.312761733934346,
+      "higher_stars": 4.749260121304434,
+      "correct_direction": true
+    },
+    {
+      "lower": "剧情一般，演技一般",
+      "higher": "剧情精彩，演技出色",
+      "lower_stars": 2.700950455783928,
+      "higher_stars": 2.39511246700665,
+      "correct_direction": false
+    },
+    {
+      "lower": "剧情很差，演员表演很差",
+      "higher": "剧情很好，演员表演很好",
+      "lower_stars": 2.217571334355418,
+      "higher_stars": 3.1687832266642038,
+      "correct_direction": true
+    },
+    {
+      "lower": "没有感动到我",
+      "higher": "深深感动了我",
+      "lower_stars": 3.8263815963874963,
+      "higher_stars": 3.957598385411565,
+      "correct_direction": true
+    },
+    {
+      "lower": "剧情不错，但是演技太差",
+      "higher": "剧情不错，而且演技很好",
+      "lower_stars": 2.7150261812949967,
+      "higher_stars": 3.2316780540274666,
+      "correct_direction": true
+    }
+  ],
+  "candidates": [
+    {
+      "kind": "ordinal",
+      "polarity_weight": 0.5,
+      "mae": 0.7533367002910771,
+      "macro_f1": 0.3875830360005518,
+      "development_pairs_correct": 6
+    },
+    {
+      "kind": "multiclass",
+      "polarity_weight": 0.5,
+      "mae": 0.7524624708249958,
+      "macro_f1": 0.36885894430557115,
+      "development_pairs_correct": 6
+    },
+    {
+      "kind": "ordinal",
+      "polarity_weight": 1.0,
+      "mae": 0.759278169884739,
+      "macro_f1": 0.392484678044967,
+      "development_pairs_correct": 6
+    },
+    {
+      "kind": "multiclass",
+      "polarity_weight": 1.0,
+      "mae": 0.752233804396222,
+      "macro_f1": 0.36869384615484735,
+      "development_pairs_correct": 6
+    },
+    {
+      "kind": "ordinal",
+      "polarity_weight": 2.0,
+      "mae": 0.7543575345524031,
+      "macro_f1": 0.381512728847618,
+      "development_pairs_correct": 6
+    },
+    {
+      "kind": "multiclass",
+      "polarity_weight": 2.0,
+      "mae": 0.75281430845332,
+      "macro_f1": 0.3658454946381544,
+      "development_pairs_correct": 6
+    }
+  ],
+  "selection_rule": "Validation MAE improvement; development direction >= baseline; no test.csv loaded. Authored contrast cases are diagnostics, not natural test accuracy.",
+  "deployed": true,
+  "new_version": "20261129T224721_polarity_multiclass",
+  "selected": {
+    "kind": "multiclass",
+    "polarity_weight": 1.0,
+    "mae": 0.752233804396222,
+    "macro_f1": 0.36869384615484735,
+    "development_pairs_correct": 6
+  },
+  "development_pairs_new": [
+    {
+      "lower": "这部电影不好看",
+      "higher": "这部电影好看",
+      "lower_stars": 2.4331487610513136,
+      "higher_stars": 4.238153431950172,
+      "correct_direction": true
+    },
+    {
+      "lower": "不推荐这部电影",
+      "higher": "推荐这部电影",
+      "lower_stars": 3.1937939434077554,
+      "higher_stars": 4.702832439526137,
+      "correct_direction": true
+    },
+    {
+      "lower": "剧情一般，演技一般",
+      "higher": "剧情精彩，演技出色",
+      "lower_stars": 2.4848387176172197,
+      "higher_stars": 3.2703333334793454,
+      "correct_direction": true
+    },
+    {
+      "lower": "剧情很差，演员表演很差",
+      "higher": "剧情很好，演员表演很好",
+      "lower_stars": 1.5483784228153372,
+      "higher_stars": 3.722779263030369,
+      "correct_direction": true
+    },
+    {
+      "lower": "没有感动到我",
+      "higher": "深深感动了我",
+      "lower_stars": 3.204502085107777,
+      "higher_stars": 4.168028326452763,
+      "correct_direction": true
+    },
+    {
+      "lower": "剧情不错，但是演技太差",
+      "higher": "剧情不错，而且演技很好",
+      "lower_stars": 2.449331763962404,
+      "higher_stars": 3.451456403560634,
+      "correct_direction": true
+    }
+  ],
+  "diagnostic_holdout_previous": [
+    {
+      "lower": "故事乏味，节奏拖沓",
+      "higher": "故事有趣，节奏紧凑",
+      "lower_stars": 2.750931970794042,
+      "higher_stars": 3.817913004038396,
+      "correct_direction": true
+    },
+    {
+      "lower": "摄影粗糙，表演敷衍",
+      "higher": "摄影精良，表演精湛",
+      "lower_stars": 3.0055071341727655,
+      "higher_stars": 3.1556895838270944,
+      "correct_direction": true
+    },
+    {
+      "lower": "演出让我非常失望",
+      "higher": "演出让我非常满意",
+      "lower_stars": 3.8110740325941284,
+      "higher_stars": 4.283395947132592,
+      "correct_direction": true
+    },
+    {
+      "lower": "既不精彩也不感人",
+      "higher": "既精彩也很感人",
+      "lower_stars": 3.9502990261443958,
+      "higher_stars": 4.391634265791467,
+      "correct_direction": true
+    },
+    {
+      "lower": "剧本不值得称赞",
+      "higher": "剧本值得称赞",
+      "lower_stars": 2.823015356511956,
+      "higher_stars": 3.3773686032516297,
+      "correct_direction": true
+    },
+    {
+      "lower": "镜头很美，但故事实在无聊",
+      "higher": "镜头很美，而且故事引人入胜",
+      "lower_stars": 2.4796151759842484,
+      "higher_stars": 3.2494125817352812,
+      "correct_direction": true
+    },
+    {
+      "lower": "观感比较差，难以投入",
+      "higher": "观感很好，令人投入",
+      "lower_stars": 3.033168282588945,
+      "higher_stars": 3.6468695761614525,
+      "correct_direction": true
+    },
+    {
+      "lower": "全片都是漏洞，情节混乱",
+      "higher": "全片细腻流畅，情节动人",
+      "lower_stars": 1.975773802492088,
+      "higher_stars": 3.639413606611854,
+      "correct_direction": true
+    }
+  ],
+  "diagnostic_holdout_new": [
+    {
+      "lower": "故事乏味，节奏拖沓",
+      "higher": "故事有趣，节奏紧凑",
+      "lower_stars": 2.3472988274260063,
+      "higher_stars": 3.798902448312461,
+      "correct_direction": true
+    },
+    {
+      "lower": "摄影粗糙，表演敷衍",
+      "higher": "摄影精良，表演精湛",
+      "lower_stars": 1.9554520646663582,
+      "higher_stars": 3.702287097580204,
+      "correct_direction": true
+    },
+    {
+      "lower": "演出让我非常失望",
+      "higher": "演出让我非常满意",
+      "lower_stars": 2.4144786829206777,
+      "higher_stars": 4.458750907450869,
+      "correct_direction": true
+    },
+    {
+      "lower": "既不精彩也不感人",
+      "higher": "既精彩也很感人",
+      "lower_stars": 3.0601335205124656,
+      "higher_stars": 4.333851580891329,
+      "correct_direction": true
+    },
+    {
+      "lower": "剧本不值得称赞",
+      "higher": "剧本值得称赞",
+      "lower_stars": 2.735155887396316,
+      "higher_stars": 3.7486163378556685,
+      "correct_direction": true
+    },
+    {
+      "lower": "镜头很美，但故事实在无聊",
+      "higher": "镜头很美，而且故事引人入胜",
+      "lower_stars": 2.550790892005519,
+      "higher_stars": 4.0003836649727855,
+      "correct_direction": true
+    },
+    {
+      "lower": "观感比较差，难以投入",
+      "higher": "观感很好，令人投入",
+      "lower_stars": 2.7953336358433014,
+      "higher_stars": 4.227020217010274,
+      "correct_direction": true
+    },
+    {
+      "lower": "全片都是漏洞，情节混乱",
+      "higher": "全片细腻流畅，情节动人",
+      "lower_stars": 1.6764309886803834,
+      "higher_stars": 4.464204674947218,
+      "correct_direction": true
+    }
+  ],
+  "user_reported_pair_unseen_during_fit_and_selection": {
+    "previous": [
+      {
+        "text": "剧情足够真诚,但演员表现力欠佳",
+        "expected_rating": 3.01700769123916,
+        "text_index": 50.425192280979005
+      },
+      {
+        "text": "剧情足够真诚,演员表现力优秀",
+        "expected_rating": 2.921277501236614,
+        "text_index": 48.03193753091535
+      }
+    ],
+    "new": [
+      {
+        "text": "剧情足够真诚,但演员表现力欠佳",
+        "expected_rating": 3.2536862369674466,
+        "text_index": 56.342155924186166
+      },
+      {
+        "text": "剧情足够真诚,演员表现力优秀",
+        "expected_rating": 3.626484447404413,
+        "text_index": 65.66211118511033
+      }
+    ]
+  }
+}

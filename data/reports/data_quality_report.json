@@ -1,0 +1,112 @@
+{
+  "seed": 20261103,
+  "source_columns": [
+    "ID",
+    "Movie_Name_EN",
+    "Movie_Name_CN",
+    "Crawl_Date",
+    "Number",
+    "Date",
+    "Star",
+    "Comment",
+    "Like",
+    "source_row_index"
+  ],
+  "filter_counts": {
+    "raw_rows": 49000,
+    "too_short_or_no_chinese": 2649,
+    "normalized_duplicate_rows": 491,
+    "unique_normalized_eligible_texts": 45860,
+    "conflicting_text_groups": 168
+  },
+  "raw_star_counts": {
+    "4": 13698,
+    "5": 11604,
+    "2": 5190,
+    "3": 11847,
+    "1": 6661
+  },
+  "sampling": "From complete-movie records recovered from an already downloaded original ZIP prefix; partial last movie excluded. Uniform reservoir per movie, followed by approximately equal per-movie quotas. Natural within-movie star distribution is retained; sample does not represent platform-wide movie distribution.",
+  "target_rows_before_near_dedup": 30000,
+  "sampled_before_near_dedup": 30000,
+  "near_duplicate_rows_removed": 10,
+  "near_duplicate_method": "Subset-level character trigram Jaccard >=0.90; deterministic min-hash-prefix candidate buckets; heuristic, not exhaustive",
+  "candidate_cap_hits": 0,
+  "final_rows": 29990,
+  "movies": 14,
+  "split_stats": {
+    "train": {
+      "rows": 21420,
+      "movies": 10,
+      "stars": {
+        "1": 3657,
+        "2": 2547,
+        "3": 4710,
+        "4": 5358,
+        "5": 5148
+      },
+      "sentiments": {
+        "positive": 10506,
+        "negative": 6204,
+        "neutral": 4710
+      }
+    },
+    "validation": {
+      "rows": 4285,
+      "movies": 2,
+      "stars": {
+        "1": 302,
+        "2": 485,
+        "3": 1590,
+        "4": 1135,
+        "5": 773
+      },
+      "sentiments": {
+        "negative": 787,
+        "positive": 1908,
+        "neutral": 1590
+      }
+    },
+    "test": {
+      "rows": 4285,
+      "movies": 2,
+      "stars": {
+        "1": 60,
+        "2": 137,
+        "3": 1053,
+        "4": 1957,
+        "5": 1078
+      },
+      "sentiments": {
+        "positive": 3035,
+        "neutral": 1053,
+        "negative": 197
+      }
+    }
+  },
+  "checks": {
+    "movie_disjoint": true,
+    "normalized_text_hash_disjoint": true,
+    "all_five_stars_present_each_split": true
+  },
+  "manual_review_rows": 500,
+  "manual_review_status": "unreviewed, overlaps model data; not an independent benchmark",
+  "files_sha256": {
+    "manual_review_500.csv": "1f081b205f3ad8cb220737f9ac35b5b0aafa2dc4c9752463ad57a28085a53ead",
+    "movie_split_manifest.csv": "c5dcd5ba3ff4b021c6f31e1ca7865cf5c34b29c3d9f539103a2df0fb846fb852",
+    "reviews_clean.csv": "d7315caa7e44edf7d1f3bdc14106a6ff5f5cd30493dd935af6d9c13ca29fccff",
+    "test.csv": "651a67bf38311bf91972fc158f43c277c82847a95d184f8ac4b8a741a60ff805",
+    "train.csv": "6c8ce9805f4bf2dc2f4c1b7c1a45dcc490f83424875c6287b3ae910bd529b674",
+    "validation.csv": "5d88388b9d7f23dea2b98e23753d867bd613ef18b83954931a6ceb6f95588dfc"
+  },
+  "independent_source_crosscheck": {
+    "matching_rows_with_cached_hf_api": 544,
+    "mismatching_rows": 0,
+    "fields": [
+      "Comment",
+      "Star",
+      "Movie_Name_CN"
+    ],
+    "note": "Checks only overlapping sampled rows, not complete-archive CRC verification."
+  }
+}

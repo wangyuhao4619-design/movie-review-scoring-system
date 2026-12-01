@@ -1,0 +1,38 @@
+{
+  "model_version": "20261130T124336_semantic_rebuilt",
+  "selected_model": "semantic_roberta_tiny",
+  "new_validation": {
+    "statistical_branch": "retrained",
+    "semantic_weight": 0.25,
+    "temperature": 1.0,
+    "mae": 0.7211985947427907,
+    "movie_mae": 0.2624321671950172,
+    "macro_f1": 0.409585668860878,
+    "bias": -0.10529371921571806,
+    "log_loss": 1.2769427355902996,
+    "known_directions": 3
+  },
+  "baseline_validation_expanded": {
+    "mae": 0.7588191879980302,
+    "movie_mae": 0.3216141391244097,
+    "macro_f1": 0.38164597628303837,
+    "bias": -0.14342235722590277,
+    "log_loss": 1.331156363581008
+  },
+  "data_hashes": {
+    "train": "541402015d4dff39d973ebd510bac7d0126a7a001545f3830a5411e9ea9b1195",
+    "validation": "620b3ef469dc160afbfa672504f063d434299369c40223c50fed8c38c43ef18f",
+    "new_test": "7b11ff793d00b65b67db10abcb77d2779ed42bc3e51abe96587ab50f4d775e9f",
+    "test_reused": "a14e203ceb13feee08b13e0efcf2705871f7e0a56dd2fc41ffd979c7d096c075",
+    "test": "651a67bf38311bf91972fc158f43c277c82847a95d184f8ac4b8a741a60ff805"
+  },
+  "pretrained_source": "https://huggingface.co/uer/roberta-tiny-wwm-chinese-cluecorpussmall",
+  "pretrained_revision": "6a4e70f3f8bcc2a64ce655e92ceeebb10ad1cafa",
+  "weight_sha256": "fb0da2c4fe07f96d7b6176882c3273cdce8e65873e0ffc1f55ce935768e1da9d",
+  "evaluation_note": "Fine-tune on18 training movies, choose checkpoint/temperature/blend on5 validation movies. Extra calibration comments are not fine-tuning examples. Test text hashes used only for preprocessing duplicate exclusions; no test labels used for fitting or selection. Old test is reused comparison; new3 movies untouched by model selection.",
+  "aggregation_calibration": {
+    "strength": 0.01,
+    "blend": 1.0,
+    "movie_mae": 0.16638673560843556
+  }
+}

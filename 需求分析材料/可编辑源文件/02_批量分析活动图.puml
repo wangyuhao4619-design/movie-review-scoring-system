@@ -1,0 +1,27 @@
+@startuml
+skinparam defaultFontName Microsoft YaHei
+title ACT01 批量分析与作品评分活动图
+start
+:用户上传CSV并设置来源范围;
+if (字段及文件限制通过？) then (是)
+else (否)
+:提示修正文件，本次导入结束;
+stop
+endif
+:用户确认导入，系统清洗并展示过滤统计;
+if (存在有效评论？) then (是)
+else (否)
+:保存过滤摘要，本次任务结束;
+stop
+endif
+:系统批量预测，记录进度与失败行;
+if (所有有效行预测成功？) then (是)
+else (否)
+:标记部分失败或失败，重试或修订后另建任务;
+stop
+endif
+:系统按作品等权聚合，记录模型和数据版本;
+:系统发布完成批次，少于30条显示样本不足;
+:用户查看作品口碑，按需导出结果;
+stop
+@enduml

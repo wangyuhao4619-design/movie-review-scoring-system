@@ -1,0 +1,142 @@
+{
+  "previous_version": "20261129T224721_polarity_multiclass",
+  "baseline_validation": {
+    "review_mae": 0.752233804396222,
+    "movie_mae": 0.19817292964052546,
+    "macro_f1": 0.36869384615484735,
+    "log_loss": 1.3575126160685274,
+    "mean_bias": -0.10382035080625887
+  },
+  "protocol": "5 folds grouped by movie, fit vocabulary and classifier in each train fold. Fit calibrator on out-of-fold TRAIN probabilities and labels. Validation selects C and mixing weight. No test read. Require review MAE, movie MAE and absolute mean bias no worse, diagnostic directions preserved. Minimize review MAE + 0.25 * movie MAE.",
+  "candidates": [
+    {
+      "C": 0.01,
+      "weight": 0.25,
+      "review_mae": 0.7545488102381015,
+      "movie_mae": 0.19963140562461024,
+      "macro_f1": 0.3700790533357554,
+      "log_loss": 1.3439458975302556,
+      "mean_bias": -0.09700094321301109,
+      "diagnostic_correct": 7
+    },
+    {
+      "C": 0.01,
+      "weight": 0.5,
+      "review_mae": 0.757181520068154,
+      "movie_mae": 0.20108988160869434,
+      "macro_f1": 0.3607396428065218,
+      "log_loss": 1.3355976791144828,
+      "mean_bias": -0.09018153561976334,
+      "diagnostic_correct": 7
+    },
+    {
+      "C": 0.01,
+      "weight": 1.0,
+      "review_mae": 0.763553530910659,
+      "movie_mae": 0.20400683357686322,
+      "macro_f1": 0.35718911000471526,
+      "log_loss": 1.3315865383458179,
+      "mean_bias": -0.07654272043326785,
+      "diagnostic_correct": 7
+    },
+    {
+      "C": 0.1,
+      "weight": 0.25,
+      "review_mae": 0.7550025640268675,
+      "movie_mae": 0.19978687967632713,
+      "macro_f1": 0.36871499693391974,
+      "log_loss": 1.3446312911894382,
+      "mean_bias": -0.0964514703840697,
+      "diagnostic_correct": 7
+    },
+    {
+      "C": 0.1,
+      "weight": 0.5,
+      "review_mae": 0.758191650834017,
+      "movie_mae": 0.20140082971212836,
+      "macro_f1": 0.3605480167301137,
+      "log_loss": 1.33689798256458,
+      "mean_bias": -0.08908258996188055,
+      "diagnostic_correct": 7
+    },
+    {
+      "C": 0.1,
+      "weight": 1.0,
+      "review_mae": 0.7660054512291239,
+      "movie_mae": 0.20462872978373148,
+      "macro_f1": 0.35777574351225877,
+      "log_loss": 1.3341263363793059,
+      "mean_bias": -0.07434482911750225,
+      "diagnostic_correct": 7
+    },
+    {
+      "C": 1,
+      "weight": 0.25,
+      "review_mae": 0.7550387316909515,
+      "movie_mae": 0.19980332457025618,
+      "macro_f1": 0.36909404941012836,
+      "log_loss": 1.3447196204495042,
+      "mean_bias": -0.0965921940342237,
+      "diagnostic_correct": 7
+    },
+    {
+      "C": 1,
+      "weight": 0.5,
+      "review_mae": 0.758272578046624,
+      "movie_mae": 0.20143371949998645,
+      "macro_f1": 0.3605068185021206,
+      "log_loss": 1.337053176019087,
+      "mean_bias": -0.08936403726218854,
+      "diagnostic_correct": 7
+    },
+    {
+      "C": 1,
+      "weight": 1.0,
+      "review_mae": 0.7661820228420445,
+      "movie_mae": 0.20469450935944722,
+      "macro_f1": 0.35717834111377933,
+      "log_loss": 1.3343762339685101,
+      "mean_bias": -0.07490772371811824,
+      "diagnostic_correct": 7
+    },
+    {
+      "C": 10,
+      "weight": 0.25,
+      "review_mae": 0.7550639341659995,
+      "movie_mae": 0.19981902065417523,
+      "macro_f1": 0.36909404941012836,
+      "log_loss": 1.3447209995382412,
+      "mean_bias": -0.09650457222949108,
+      "diagnostic_correct": 7
+    },
+    {
+      "C": 10,
+      "weight": 0.5,
+      "review_mae": 0.7583300939032153,
+      "movie_mae": 0.20146511166782521,
+      "macro_f1": 0.36048634798983514,
+      "log_loss": 1.3370648689550566,
+      "mean_bias": -0.08918879365272331,
+      "diagnostic_correct": 7
+    },
+    {
+      "C": 10,
+      "weight": 1.0,
+      "review_mae": 0.7663233455452868,
+      "movie_mae": 0.20475729369512474,
+      "macro_f1": 0.35682799047772307,
+      "log_loss": 1.3344435135948824,
+      "mean_bias": -0.07455723649918773,
+      "diagnostic_correct": 7
+    }
+  ],
+  "train_oof_metrics": {
+    "review_mae": 0.8484120596585147,
+    "movie_mae": 0.40210420011271913,
+    "macro_f1": 0.42300696777460595,
+    "log_loss": 1.287826860728852,
+    "mean_bias": -0.03065795804300442
+  },
+  "candidate_version": null,
+  "deployed": false
+}

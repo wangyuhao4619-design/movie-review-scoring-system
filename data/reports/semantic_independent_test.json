@@ -1,0 +1,52 @@
+{
+  "model_version": "20261130T124336_semantic_rebuilt",
+  "previous_version": "20261130T102907_calibrated_ordinal_ensemble",
+  "test_sha256": "7b11ff793d00b65b67db10abcb77d2779ed42bc3e51abe96587ab50f4d775e9f",
+  "rows": 2080,
+  "movies": 3,
+  "new_model": {
+    "mae": 0.7092277847781131,
+    "movie_mae": 0.1982929826640579,
+    "macro_f1": 0.40419770248217546,
+    "bias": -0.1832995838518231,
+    "log_loss": 1.197698778595763,
+    "calibrated_movie_mae": 0.20285751760351708
+  },
+  "previous_model": {
+    "mae": 0.7348822559261936,
+    "movie_mae": 0.22773613548006214,
+    "macro_f1": 0.41856998582507926,
+    "bias": -0.23030753304918242,
+    "log_loss": 1.2369069521126352
+  },
+  "movie_comparison": [
+    {
+      "电影": "你的名字",
+      "评论数": 747,
+      "实际样本均分（10分制）": 8.551539491298527,
+      "前版预测（10分制）": 7.42375765652666,
+      "新模型单条均值（10分制）": 7.620714278310336,
+      "新模型作品评分（10分制）": 8.28455303682802,
+      "新模型偏差": -0.26698645447050673
+    },
+    {
+      "电影": "变形金刚4",
+      "评论数": 472,
+      "实际样本均分（10分制）": 6.262711864406779,
+      "前版预测（10分制）": 6.031764796948146,
+      "新模型单条均值（10分制）": 6.045051793303181,
+      "新模型作品评分（10分制）": 5.512429844363828,
+      "新模型偏差": -0.7502820200429516
+    },
+    {
+      "电影": "美人鱼",
+      "评论数": 861,
+      "实际样本均分（10分制）": 6.545876887340302,
+      "前版预测（10分制）": 6.538188976690431,
+      "新模型单条均值（10分制）": 6.5871494992328605,
+      "新模型作品评分（10分制）": 6.346000256232658,
+      "新模型偏差": -0.1998766311076441
+    }
+  ],
+  "protocol": "New movies were assigned before training by hash of names. No training or validation script reads this test file. This evaluation runs only after validation checkpoint selection and deployment. Source sampling is clustered and star labels unreviewed; new-test findings must not be used to tune this version."
+}

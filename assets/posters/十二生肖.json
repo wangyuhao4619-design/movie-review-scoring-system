@@ -1,0 +1,49 @@
+{
+  "type": "standard",
+  "title": "CZ12",
+  "displaytitle": "<i>CZ12</i>",
+  "namespace": {
+    "id": 0,
+    "text": ""
+  },
+  "wikibase_item": "Q391143",
+  "titles": {
+    "canonical": "CZ12",
+    "normalized": "CZ12",
+    "display": "<i>CZ12</i>"
+  },
+  "pageid": 34317793,
+  "thumbnail": {
+    "source": "https://upload.wikimedia.org/wikipedia/en/4/4c/ChineseZodiacHKposter.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "width": 266,
+    "height": 373
+  },
+  "originalimage": {
+    "source": "https://upload.wikimedia.org/wikipedia/en/4/4c/ChineseZodiacHKposter.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "width": 266,
+    "height": 373
+  },
+  "lang": "en",
+  "dir": "ltr",
+  "revision": "1379028694",
+  "tid": "0c9f4001-c254-11f1-b216-fbae9f39f752",
+  "timestamp": "2026-10-07T13:36:07Z",
+  "description": "2012 Chinese-Hong Kong film by Jackie Chan",
+  "description_source": "local",
+  "content_urls": {
+    "desktop": {
+      "page": "https://en.wikipedia.org/wiki/CZ12",
+      "revisions": "https://en.wikipedia.org/wiki/CZ12?action=history",
+      "edit": "https://en.wikipedia.org/wiki/CZ12?action=edit",
+      "talk": "https://en.wikipedia.org/wiki/Talk:CZ12"
+    },
+    "mobile": {
+      "page": "https://en.wikipedia.org/wiki/CZ12",
+      "revisions": "https://en.wikipedia.org/wiki/Special:History/CZ12",
+      "edit": "https://en.wikipedia.org/wiki/CZ12?action=edit",
+      "talk": "https://en.wikipedia.org/wiki/Talk:CZ12"
+    }
+  },
+  "extract": "CZ12, also known as Armour of God III: Chinese Zodiac and Chinese Zodiac, is a 2012 action adventure comedy film co-written, co-produced and directed by Jackie Chan, who also starred as the main character in the film. A Chinese-Hong Kong co-production, the film is the third film of a franchise that began with Armour of God (1986) and its sequel, Armour of God II: Operation Condor (1991). The film co-stars Kwon Sang-woo, Liao Fan, Zoe Zhang, Anna Yao and Laura Weissbecker.",
+  "extract_html": "<p><i><b>CZ12</b></i>, also known as <i><b>Armour of God III: Chinese Zodiac</b></i> and <i><b>Chinese Zodiac</b></i>, is a 2012 action adventure comedy film co-written, co-produced and directed by Jackie Chan, who also starred as the main character in the film. A Chinese-Hong Kong co-production, the film is the third film of a franchise that began with <i>Armour of God</i> (1986) and its sequel, <i>Armour of God II: Operation Condor</i> (1991). The film co-stars Kwon Sang-woo, Liao Fan, Zoe Zhang, Anna Yao and Laura Weissbecker.</p>"
+}

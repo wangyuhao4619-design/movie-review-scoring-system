@@ -1,0 +1,49 @@
+{
+  "type": "standard",
+  "title": "Forever Young (2015 film)",
+  "displaytitle": "<i>Forever Young</i> (2015 film)",
+  "namespace": {
+    "id": 0,
+    "text": ""
+  },
+  "wikibase_item": "Q20062744",
+  "titles": {
+    "canonical": "Forever_Young_(2015_film)",
+    "normalized": "Forever Young (2015 film)",
+    "display": "<i>Forever Young</i> (2015 film)"
+  },
+  "pageid": 47208794,
+  "thumbnail": {
+    "source": "https://upload.wikimedia.org/wikipedia/en/1/1b/Forever_Young_2015_Chinese_film_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "width": 267,
+    "height": 373
+  },
+  "originalimage": {
+    "source": "https://upload.wikimedia.org/wikipedia/en/1/1b/Forever_Young_2015_Chinese_film_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "width": 267,
+    "height": 373
+  },
+  "lang": "en",
+  "dir": "ltr",
+  "revision": "1387635817",
+  "tid": "bfa21595-e859-11f1-8f4b-4c2317584184",
+  "timestamp": "2026-11-24T22:52:39Z",
+  "description": "2015 Chinese film",
+  "description_source": "local",
+  "content_urls": {
+    "desktop": {
+      "page": "https://en.wikipedia.org/wiki/Forever_Young_(2015_film)",
+      "revisions": "https://en.wikipedia.org/wiki/Forever_Young_(2015_film)?action=history",
+      "edit": "https://en.wikipedia.org/wiki/Forever_Young_(2015_film)?action=edit",
+      "talk": "https://en.wikipedia.org/wiki/Talk:Forever_Young_(2015_film)"
+    },
+    "mobile": {
+      "page": "https://en.wikipedia.org/wiki/Forever_Young_(2015_film)",
+      "revisions": "https://en.wikipedia.org/wiki/Special:History/Forever_Young_(2015_film)",
+      "edit": "https://en.wikipedia.org/wiki/Forever_Young_(2015_film)?action=edit",
+      "talk": "https://en.wikipedia.org/wiki/Talk:Forever_Young_(2015_film)"
+    }
+  },
+  "extract": "Forever Young is a 2015 Chinese coming-of-age film directed by He Jiong and starring Li Yifeng and Zhang Huiwen. The film was released on July 10, 2015.",
+  "extract_html": "<p><i><b>Forever Young</b></i> is a 2015 Chinese coming-of-age film directed by He Jiong and starring Li Yifeng and Zhang Huiwen. The film was released on July 10, 2015.</p>"
+}

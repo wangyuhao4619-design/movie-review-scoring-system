@@ -1,0 +1,49 @@
+{
+  "type": "standard",
+  "title": "You Are My Sunshine (2015 film)",
+  "displaytitle": "<i>You Are My Sunshine</i> (2015 film)",
+  "namespace": {
+    "id": 0,
+    "text": ""
+  },
+  "wikibase_item": "Q19849292",
+  "titles": {
+    "canonical": "You_Are_My_Sunshine_(2015_film)",
+    "normalized": "You Are My Sunshine (2015 film)",
+    "display": "<i>You Are My Sunshine</i> (2015 film)"
+  },
+  "pageid": 46581433,
+  "thumbnail": {
+    "source": "https://upload.wikimedia.org/wikipedia/en/0/09/You_Are_My_Sunshine_2015_film_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "width": 267,
+    "height": 373
+  },
+  "originalimage": {
+    "source": "https://upload.wikimedia.org/wikipedia/en/0/09/You_Are_My_Sunshine_2015_film_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "width": 267,
+    "height": 373
+  },
+  "lang": "en",
+  "dir": "ltr",
+  "revision": "1358930633",
+  "tid": "e3440dfe-65e5-11f1-89b4-7e314bf90be9",
+  "timestamp": "2026-06-11T22:35:46Z",
+  "description": "2015 Chinese film",
+  "description_source": "local",
+  "content_urls": {
+    "desktop": {
+      "page": "https://en.wikipedia.org/wiki/You_Are_My_Sunshine_(2015_film)",
+      "revisions": "https://en.wikipedia.org/wiki/You_Are_My_Sunshine_(2015_film)?action=history",
+      "edit": "https://en.wikipedia.org/wiki/You_Are_My_Sunshine_(2015_film)?action=edit",
+      "talk": "https://en.wikipedia.org/wiki/Talk:You_Are_My_Sunshine_(2015_film)"
+    },
+    "mobile": {
+      "page": "https://en.wikipedia.org/wiki/You_Are_My_Sunshine_(2015_film)",
+      "revisions": "https://en.wikipedia.org/wiki/Special:History/You_Are_My_Sunshine_(2015_film)",
+      "edit": "https://en.wikipedia.org/wiki/You_Are_My_Sunshine_(2015_film)?action=edit",
+      "talk": "https://en.wikipedia.org/wiki/Talk:You_Are_My_Sunshine_(2015_film)"
+    }
+  },
+  "extract": "You Are My Sunshine, also known as Silent Separation, is a 2015 Chinese romantic drama film starring Huang Xiaoming, Yang Mi, Tong Dawei, and Angelababy. It was released on 30 April 2015. The movie is based on the novel Silent Separation written by Gu Man. A 2015 Chinese television series, My Sunshine, is based on the same novel.",
+  "extract_html": "<p><i><b>You Are My Sunshine</b></i>, also known as <i>Silent Separation</i>, is a 2015 Chinese romantic drama film starring Huang Xiaoming, Yang Mi, Tong Dawei, and Angelababy. It was released on 30 April 2015. The movie is based on the novel <i>Silent Separation</i> written by Gu Man. A 2015 Chinese television series, <i>My Sunshine</i>, is based on the same novel.</p>"
+}

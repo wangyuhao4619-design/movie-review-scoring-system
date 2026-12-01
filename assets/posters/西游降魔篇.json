@@ -1,0 +1,49 @@
+{
+  "type": "standard",
+  "title": "Journey to the West: Conquering the Demons",
+  "displaytitle": "<i>Journey to the West: Conquering the Demons</i>",
+  "namespace": {
+    "id": 0,
+    "text": ""
+  },
+  "wikibase_item": "Q4253250",
+  "titles": {
+    "canonical": "Journey_to_the_West:_Conquering_the_Demons",
+    "normalized": "Journey to the West: Conquering the Demons",
+    "display": "<i>Journey to the West: Conquering the Demons</i>"
+  },
+  "pageid": 37089124,
+  "thumbnail": {
+    "source": "https://upload.wikimedia.org/wikipedia/en/a/ab/JourneytotheWestConqueringtheDemons.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "width": 254,
+    "height": 391
+  },
+  "originalimage": {
+    "source": "https://upload.wikimedia.org/wikipedia/en/a/ab/JourneytotheWestConqueringtheDemons.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "width": 254,
+    "height": 391
+  },
+  "lang": "en",
+  "dir": "ltr",
+  "revision": "1386661875",
+  "tid": "728803de-e457-11f1-a464-fce38708c3ef",
+  "timestamp": "2026-11-19T20:26:06Z",
+  "description": "2013 Chinese-Hong Kong film by Stephen Chow and Derek Kwok",
+  "description_source": "local",
+  "content_urls": {
+    "desktop": {
+      "page": "https://en.wikipedia.org/wiki/Journey_to_the_West%3A_Conquering_the_Demons",
+      "revisions": "https://en.wikipedia.org/wiki/Journey_to_the_West%3A_Conquering_the_Demons?action=history",
+      "edit": "https://en.wikipedia.org/wiki/Journey_to_the_West%3A_Conquering_the_Demons?action=edit",
+      "talk": "https://en.wikipedia.org/wiki/Talk:Journey_to_the_West%3A_Conquering_the_Demons"
+    },
+    "mobile": {
+      "page": "https://en.wikipedia.org/wiki/Journey_to_the_West%3A_Conquering_the_Demons",
+      "revisions": "https://en.wikipedia.org/wiki/Special:History/Journey_to_the_West%3A_Conquering_the_Demons",
+      "edit": "https://en.wikipedia.org/wiki/Journey_to_the_West%3A_Conquering_the_Demons?action=edit",
+      "talk": "https://en.wikipedia.org/wiki/Talk:Journey_to_the_West%3A_Conquering_the_Demons"
+    }
+  },
+  "extract": "Journey to the West: Conquering the Demons is a 2013 fantasy comedy film co-written and produced by Stephen Chow and co-directed by Chow and Derek Kwok. A Chinese-Hong Kong co-production, the movie was first announced in July 2011 and was released on 10 February 2013 in China. The film is a loose comedic re-interpretation of the 16th-century novel Journey to the West, a Chinese literary classic often believed to be written by Wu Cheng'en.",
+  "extract_html": "<p><i><b>Journey to the West: Conquering the Demons</b></i> is a 2013 fantasy comedy film co-written and produced by Stephen Chow and co-directed by Chow and Derek Kwok. A Chinese-Hong Kong co-production, the movie was first announced in July 2011 and was released on 10 February 2013 in China. The film is a loose comedic re-interpretation of the 16th-century novel <i>Journey to the West</i>, a Chinese literary classic often believed to be written by Wu Cheng'en.</p>"
+}

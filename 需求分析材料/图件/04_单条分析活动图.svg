@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1250" viewBox="0 0 1400 1250"><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#253F55"/></marker></defs><rect width="100%" height="100%" fill="white"/>
+<text x="700.0" y="48" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="30" font-weight="700" fill="#15344A">ACT03 单条评论分析活动图</text>
+<circle cx="440" cy="100" r="10" fill="#253F55"/>
+<path d="M440 110 V155" fill="none" stroke="#253F55" stroke-width="2.2"/>
+<polygon points="440.0,155.0 445.0,144.0 435.0,144.0" fill="#253F55"/>
+<rect x="180.0" y="155" width="520" height="78" rx="12" fill="#F1F6FA" stroke="#253F55" stroke-width="2"/>
+<text x="440.0" y="202.0" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="22" font-weight="400" fill="#15344A">用户输入短评并提交</text>
+<path d="M440 233 V285" fill="none" stroke="#253F55" stroke-width="2.2"/>
+<polygon points="440.0,285.0 445.0,274.0 435.0,274.0" fill="#253F55"/>
+<polygon points="440.0,285 670.0,340.0 440.0,395 210.0,340.0" fill="#EAF6F1" stroke="#253F55" stroke-width="2"/>
+<text x="440.0" y="347.0" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="20" font-weight="400" fill="#15344A">文本非空？</text>
+<text x="408" y="421" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="18" font-weight="400" fill="#15344A">是</text>
+<path d="M670.0 340.0 H930" fill="none" stroke="#253F55" stroke-width="2.2"/>
+<polygon points="930.0,340.0 919.0,335.0 919.0,345.0" fill="#253F55"/>
+<text x="850" y="325.0" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="19" font-weight="400" fill="#15344A">否</text>
+<rect x="930" y="301.0" width="410" height="78" rx="12" fill="#F1F6FA" stroke="#253F55" stroke-width="2"/>
+<text x="1135.0" y="333.0" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="22" font-weight="400" fill="#15344A">提示补充文本</text>
+<text x="1135.0" y="363.0" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="22" font-weight="400" fill="#15344A">本次请求结束</text>
+<path d="M1135 379.0 V413.0" fill="none" stroke="#253F55" stroke-width="2.2"/>
+<polygon points="1135.0,413.0 1140.0,402.0 1130.0,402.0" fill="#253F55"/>
+<circle cx="1135" cy="427.0" r="13" fill="white" stroke="#253F55" stroke-width="2"/>
+<circle cx="1135" cy="427.0" r="8" fill="#253F55"/>
+<path d="M440 395 V455" fill="none" stroke="#253F55" stroke-width="2.2"/>
+<polygon points="440.0,455.0 445.0,444.0 435.0,444.0" fill="#253F55"/>
+<rect x="180.0" y="455" width="520" height="78" rx="12" fill="#F1F6FA" stroke="#253F55" stroke-width="2"/>
+<text x="440.0" y="487.0" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="22" font-weight="400" fill="#15344A">系统检查输入长度</text>
+<text x="440.0" y="517.0" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="22" font-weight="400" fill="#15344A">超限时提示并等待用户确认</text>
+<path d="M440 533 V595" fill="none" stroke="#253F55" stroke-width="2.2"/>
+<polygon points="440.0,595.0 445.0,584.0 435.0,584.0" fill="#253F55"/>
+<polygon points="440.0,595 670.0,650.0 440.0,705 210.0,650.0" fill="#EAF6F1" stroke="#253F55" stroke-width="2"/>
+<text x="440.0" y="657.0" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="20" font-weight="400" fill="#15344A">长度可接受或确认截断？</text>
+<text x="408" y="731" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="18" font-weight="400" fill="#15344A">是</text>
+<path d="M670.0 650.0 H930" fill="none" stroke="#253F55" stroke-width="2.2"/>
+<polygon points="930.0,650.0 919.0,645.0 919.0,655.0" fill="#253F55"/>
+<text x="850" y="635.0" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="19" font-weight="400" fill="#15344A">否</text>
+<rect x="930" y="611.0" width="410" height="78" rx="12" fill="#F1F6FA" stroke="#253F55" stroke-width="2"/>
+<text x="1135.0" y="643.0" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="22" font-weight="400" fill="#15344A">用户取消</text>
+<text x="1135.0" y="673.0" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="22" font-weight="400" fill="#15344A">本次请求结束</text>
+<path d="M1135 689.0 V723.0" fill="none" stroke="#253F55" stroke-width="2.2"/>
+<polygon points="1135.0,723.0 1140.0,712.0 1130.0,712.0" fill="#253F55"/>
+<circle cx="1135" cy="737.0" r="13" fill="white" stroke="#253F55" stroke-width="2"/>
+<circle cx="1135" cy="737.0" r="8" fill="#253F55"/>
+<path d="M440 705 V765" fill="none" stroke="#253F55" stroke-width="2.2"/>
+<polygon points="440.0,765.0 445.0,754.0 435.0,754.0" fill="#253F55"/>
+<rect x="180.0" y="765" width="520" height="78" rx="12" fill="#F1F6FA" stroke="#253F55" stroke-width="2"/>
+<text x="440.0" y="812.0" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="22" font-weight="400" fill="#15344A">系统按当前模型预处理并推理</text>
+<path d="M440 843 V905" fill="none" stroke="#253F55" stroke-width="2.2"/>
+<polygon points="440.0,905.0 445.0,894.0 435.0,894.0" fill="#253F55"/>
+<polygon points="440.0,905 670.0,960.0 440.0,1015 210.0,960.0" fill="#EAF6F1" stroke="#253F55" stroke-width="2"/>
+<text x="440.0" y="967.0" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="20" font-weight="400" fill="#15344A">模型可用且推理成功？</text>
+<text x="408" y="1041" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="18" font-weight="400" fill="#15344A">是</text>
+<path d="M670.0 960.0 H930" fill="none" stroke="#253F55" stroke-width="2.2"/>
+<polygon points="930.0,960.0 919.0,955.0 919.0,965.0" fill="#253F55"/>
+<text x="850" y="945.0" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="19" font-weight="400" fill="#15344A">否</text>
+<rect x="930" y="921.0" width="410" height="78" rx="12" fill="#F1F6FA" stroke="#253F55" stroke-width="2"/>
+<text x="1135.0" y="953.0" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="22" font-weight="400" fill="#15344A">提示模型或推理错误</text>
+<text x="1135.0" y="983.0" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="22" font-weight="400" fill="#15344A">不显示评分</text>
+<path d="M1135 999.0 V1033.0" fill="none" stroke="#253F55" stroke-width="2.2"/>
+<polygon points="1135.0,1033.0 1140.0,1022.0 1130.0,1022.0" fill="#253F55"/>
+<circle cx="1135" cy="1047.0" r="13" fill="white" stroke="#253F55" stroke-width="2"/>
+<circle cx="1135" cy="1047.0" r="8" fill="#253F55"/>
+<path d="M440 1015 V1075" fill="none" stroke="#253F55" stroke-width="2.2"/>
+<polygon points="440.0,1075.0 445.0,1064.0 435.0,1064.0" fill="#253F55"/>
+<rect x="180.0" y="1075" width="520" height="78" rx="12" fill="#F1F6FA" stroke="#253F55" stroke-width="2"/>
+<text x="440.0" y="1107.0" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="22" font-weight="400" fill="#15344A">计算五星期望与情感概率</text>
+<text x="440.0" y="1137.0" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="22" font-weight="400" fill="#15344A">显示指数及模型版本</text>
+<path d="M440 1153 V1176" fill="none" stroke="#253F55" stroke-width="2.2"/>
+<polygon points="440.0,1176.0 445.0,1165.0 435.0,1165.0" fill="#253F55"/>
+<circle cx="440" cy="1190" r="13" fill="white" stroke="#253F55" stroke-width="2"/>
+<circle cx="440" cy="1190" r="8" fill="#253F55"/></svg>

@@ -1,0 +1,232 @@
+{
+  "seed": 20261130,
+  "architecture": "Chinese pretrained RoBERTa Tiny (BERT encoder) fine-tuned for five stars",
+  "source": {
+    "repository": "uer/roberta-tiny-wwm-chinese-cluecorpussmall",
+    "revision": "6a4e70f3f8bcc2a64ce655e92ceeebb10ad1cafa",
+    "source_page": "https://huggingface.co/uer/roberta-tiny-wwm-chinese-cluecorpussmall",
+    "license_as_declared": null,
+    "files": [
+      {
+        "name": "config.json",
+        "bytes": 621,
+        "sha256": "34e103e6dc4a98d3baa564fb9e8278c42a50288c9ad0736d9832a9444f4ce2dc",
+        "url": "https://huggingface.co/uer/roberta-tiny-wwm-chinese-cluecorpussmall/resolve/6a4e70f3f8bcc2a64ce655e92ceeebb10ad1cafa/config.json"
+      },
+      {
+        "name": "vocab.txt",
+        "bytes": 109540,
+        "sha256": "45bbac6b341c319adc98a532532882e91a9cefc0329aa57bac9ae761c27b291c",
+        "url": "https://huggingface.co/uer/roberta-tiny-wwm-chinese-cluecorpussmall/resolve/6a4e70f3f8bcc2a64ce655e92ceeebb10ad1cafa/vocab.txt"
+      },
+      {
+        "name": "pytorch_model.bin",
+        "bytes": 12841159,
+        "sha256": "35f53ca6d452c8d5be3f7886817cdbe898256959086f756bec666200bc72d4de",
+        "url": "https://huggingface.co/uer/roberta-tiny-wwm-chinese-cluecorpussmall/resolve/6a4e70f3f8bcc2a64ce655e92ceeebb10ad1cafa/pytorch_model.bin"
+      },
+      {
+        "name": "README.md",
+        "bytes": 8640,
+        "sha256": "d66ce340d4305bdf480c920457fd0d1c078d9de7f5d0388a14ad1d6ae2688f0f",
+        "url": "https://huggingface.co/uer/roberta-tiny-wwm-chinese-cluecorpussmall/resolve/6a4e70f3f8bcc2a64ce655e92ceeebb10ad1cafa/README.md"
+      }
+    ]
+  },
+  "train_rows": 46990,
+  "train_movies": 18,
+  "validation_rows": 7137,
+  "validation_movies": 5,
+  "baseline_version": "20261130T102907_calibrated_ordinal_ensemble",
+  "baseline_validation_expanded": {
+    "mae": 0.7588191879980302,
+    "movie_mae": 0.3216141391244097,
+    "macro_f1": 0.38164597628303837,
+    "bias": -0.14342235722590277,
+    "log_loss": 1.331156363581008
+  },
+  "hyperparameters": {
+    "epochs_max": 6,
+    "batch_size": 64,
+    "max_tokens": 128,
+    "encoder_lr": 0.0002,
+    "head_lr": 0.0005,
+    "loss": "CrossEntropy + 0.25 * squared error of expected stars",
+    "sampling": "Equal expected contribution per training movie, natural within-movie labels",
+    "long_text": "First 95 and last 31 content tokens when over 126, plus CLS/SEP"
+  },
+  "protocol": "No test files read. Checkpoint selected on expanded validation MAE + 0.25 movie MAE, subject to 3 known direction checks. Diagnostics are regression checks, not independent accuracy.",
+  "epochs": [
+    {
+      "epoch": 1,
+      "mae": 0.7954280378866048,
+      "movie_mae": 0.28665225183926946,
+      "macro_f1": 0.3428440199232231,
+      "bias": -0.10415528591217767,
+      "log_loss": 1.3304611444473267,
+      "known_directions": 3,
+      "pair_stars": [
+        [
+          4.157629050314426,
+          4.542956115677953
+        ],
+        [
+          4.371305752545595,
+          4.586652664467692
+        ],
+        [
+          1.9247139990329742,
+          4.477179110050201
+        ]
+      ],
+      "elapsed_seconds": 206.82800000000134
+    },
+    {
+      "epoch": 2,
+      "mae": 0.8271009754357553,
+      "movie_mae": 0.24531603013789685,
+      "macro_f1": 0.36697358856351314,
+      "bias": -0.13560639685172526,
+      "log_loss": 1.409580111503601,
+      "known_directions": 3,
+      "pair_stars": [
+        [
+          4.107916099950671,
+          4.519219252746552
+        ],
+        [
+          4.3673852533102036,
+          4.785820245742798
+        ],
+        [
+          1.6326803341507912,
+          4.451453043147922
+        ]
+      ],
+      "elapsed_seconds": 404.14100000000326
+    },
+    {
+      "epoch": 3,
+      "mae": 0.7797937026100481,
+      "movie_mae": 0.2407703544147405,
+      "macro_f1": 0.3998738948537291,
+      "bias": -0.07335918685139811,
+      "log_loss": 1.3553158044815063,
+      "known_directions": 3,
+      "pair_stars": [
+        [
+          4.114773006178439,
+          4.26579808909446
+        ],
+        [
+          3.7216637432575226,
+          4.829227784648538
+        ],
+        [
+          1.8952647298574448,
+          4.680452644824982
+        ]
+      ],
+      "elapsed_seconds": 602.625
+    },
+    {
+      "epoch": 4,
+      "mae": 0.7951780875812795,
+      "movie_mae": 0.20593753213538912,
+      "macro_f1": 0.39643499898095685,
+      "bias": -0.08382445235450368,
+      "log_loss": 1.4107123613357544,
+      "known_directions": 3,
+      "pair_stars": [
+        [
+          4.2237053154967725,
+          4.411750756204128
+        ],
+        [
+          2.9509108439087868,
+          4.887331143952906
+        ],
+        [
+          1.3978929799050093,
+          4.287515047937632
+        ]
+      ],
+      "elapsed_seconds": 801.9219999999987
+    },
+    {
+      "epoch": 5,
+      "mae": 0.7797038438460475,
+      "movie_mae": 0.21064415008276657,
+      "macro_f1": 0.4033924955032636,
+      "bias": -0.040842552123350806,
+      "log_loss": 1.4017727375030518,
+      "known_directions": 3,
+      "pair_stars": [
+        [
+          4.228058224078268,
+          4.367531387833878
+        ],
+        [
+          3.701781377196312,
+          4.903072403045371
+        ],
+        [
+          1.6706136390566826,
+          4.552375763654709
+        ]
+      ],
+      "elapsed_seconds": 998.4060000000027
+    },
+    {
+      "epoch": 6,
+      "mae": 0.7882785424955407,
+      "movie_mae": 0.2105387381369173,
+      "macro_f1": 0.400882442891448,
+      "bias": -0.09104969391715403,
+      "log_loss": 1.416717529296875,
+      "known_directions": 3,
+      "pair_stars": [
+        [
+          4.131740319542587,
+          4.268708863295615
+        ],
+        [
+          2.879184678196907,
+          4.894732415676117
+        ],
+        [
+          1.5345709025859833,
+          4.462293818593025
+        ]
+      ],
+      "elapsed_seconds": 1196.7030000000013
+    }
+  ],
+  "selected": {
+    "epoch": 5,
+    "mae": 0.7797038438460475,
+    "movie_mae": 0.21064415008276657,
+    "macro_f1": 0.4033924955032636,
+    "bias": -0.040842552123350806,
+    "log_loss": 1.4017727375030518,
+    "known_directions": 3,
+    "pair_stars": [
+      [
+        4.228058224078268,
+        4.367531387833878
+      ],
+      [
+        3.701781377196312,
+        4.903072403045371
+      ],
+      [
+        1.6706136390566826,
+        4.552375763654709
+      ]
+    ],
+    "elapsed_seconds": 998.4060000000027
+  },
+  "candidate_version": "20261130T124236_semantic_roberta_tiny",
+  "deployed": false,
+  "elapsed_seconds": 1196.7030000000013
+}

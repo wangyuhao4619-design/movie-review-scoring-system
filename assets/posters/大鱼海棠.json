@@ -1,0 +1,49 @@
+{
+  "type": "standard",
+  "title": "Big Fish & Begonia",
+  "displaytitle": "<i>Big Fish &amp; Begonia</i>",
+  "namespace": {
+    "id": 0,
+    "text": ""
+  },
+  "wikibase_item": "Q10938623",
+  "titles": {
+    "canonical": "Big_Fish_&_Begonia",
+    "normalized": "Big Fish & Begonia",
+    "display": "<i>Big Fish &amp; Begonia</i>"
+  },
+  "pageid": 44205251,
+  "thumbnail": {
+    "source": "https://upload.wikimedia.org/wikipedia/en/0/07/Big_Fish_%26_Chinese_Flowering_Crabapple_poster.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "width": 250,
+    "height": 375
+  },
+  "originalimage": {
+    "source": "https://upload.wikimedia.org/wikipedia/en/0/07/Big_Fish_%26_Chinese_Flowering_Crabapple_poster.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "width": 250,
+    "height": 375
+  },
+  "lang": "en",
+  "dir": "ltr",
+  "revision": "1374406287",
+  "tid": "a8db5003-ae2a-11f1-8ac3-9e974add2e86",
+  "timestamp": "2026-09-11T21:49:27Z",
+  "description": "2016 Chinese film",
+  "description_source": "local",
+  "content_urls": {
+    "desktop": {
+      "page": "https://en.wikipedia.org/wiki/Big_Fish_%26_Begonia",
+      "revisions": "https://en.wikipedia.org/wiki/Big_Fish_%26_Begonia?action=history",
+      "edit": "https://en.wikipedia.org/wiki/Big_Fish_%26_Begonia?action=edit",
+      "talk": "https://en.wikipedia.org/wiki/Talk:Big_Fish_%26_Begonia"
+    },
+    "mobile": {
+      "page": "https://en.wikipedia.org/wiki/Big_Fish_%26_Begonia",
+      "revisions": "https://en.wikipedia.org/wiki/Special:History/Big_Fish_%26_Begonia",
+      "edit": "https://en.wikipedia.org/wiki/Big_Fish_%26_Begonia?action=edit",
+      "talk": "https://en.wikipedia.org/wiki/Talk:Big_Fish_%26_Begonia"
+    }
+  },
+  "extract": "Big Fish & Begonia is a 2016 Chinese animated epic fantasy film written, produced and directed by Liang Xuan and Zhang Chun. The first animated feature film of B&T Studio collaborating with Studio Mir, it is a joint investment by B&T and Enlight Media. It was released in both 2D and 3D formats in China by Enlight Media on 8 July 2016.",
+  "extract_html": "<p><i><b>Big Fish &amp; Begonia</b></i> is a 2016 Chinese animated epic fantasy film written, produced and directed by Liang Xuan and Zhang Chun. The first animated feature film of B&amp;T Studio collaborating with Studio Mir, it is a joint investment by B&amp;T and Enlight Media. It was released in both 2D and 3D formats in China by Enlight Media on 8 July 2016.</p>"
+}

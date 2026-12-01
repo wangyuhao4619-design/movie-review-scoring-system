@@ -1,0 +1,49 @@
+{
+  "type": "standard",
+  "title": "Iron Man (2008 film)",
+  "displaytitle": "<i>Iron Man</i> (2008 film)",
+  "namespace": {
+    "id": 0,
+    "text": ""
+  },
+  "wikibase_item": "Q192724",
+  "titles": {
+    "canonical": "Iron_Man_(2008_film)",
+    "normalized": "Iron Man (2008 film)",
+    "display": "<i>Iron Man</i> (2008 film)"
+  },
+  "pageid": 5676692,
+  "thumbnail": {
+    "source": "https://upload.wikimedia.org/wikipedia/en/0/02/Iron_Man_%282008_film%29_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "width": 260,
+    "height": 384
+  },
+  "originalimage": {
+    "source": "https://upload.wikimedia.org/wikipedia/en/0/02/Iron_Man_%282008_film%29_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "width": 260,
+    "height": 384
+  },
+  "lang": "en",
+  "dir": "ltr",
+  "revision": "1387246023",
+  "tid": "1b518f16-e6f2-11f1-af27-8272a5c6ba3e",
+  "timestamp": "2026-11-23T03:58:14Z",
+  "description": "Marvel Studios film",
+  "description_source": "local",
+  "content_urls": {
+    "desktop": {
+      "page": "https://en.wikipedia.org/wiki/Iron_Man_(2008_film)",
+      "revisions": "https://en.wikipedia.org/wiki/Iron_Man_(2008_film)?action=history",
+      "edit": "https://en.wikipedia.org/wiki/Iron_Man_(2008_film)?action=edit",
+      "talk": "https://en.wikipedia.org/wiki/Talk:Iron_Man_(2008_film)"
+    },
+    "mobile": {
+      "page": "https://en.wikipedia.org/wiki/Iron_Man_(2008_film)",
+      "revisions": "https://en.wikipedia.org/wiki/Special:History/Iron_Man_(2008_film)",
+      "edit": "https://en.wikipedia.org/wiki/Iron_Man_(2008_film)?action=edit",
+      "talk": "https://en.wikipedia.org/wiki/Talk:Iron_Man_(2008_film)"
+    }
+  },
+  "extract": "Iron Man is a 2008 American superhero film based on the Marvel Comics character Iron Man. Produced by Marvel Studios and distributed by Paramount Pictures, it is the first film in the Marvel Cinematic Universe (MCU). Directed by Jon Favreau and written by the teams of Mark Fergus & Hawk Ostby and Art Marcum & Matt Holloway, the film stars Robert Downey Jr. as Tony Stark / Iron Man alongside Terrence Howard, Jeff Bridges, Gwyneth Paltrow, Leslie Bibb, and Shaun Toub. In the film, world-famous industrialist and master engineer Stark builds a mechanized suit of armor to escape from captivity by a terrorist group, and then uses the suit to become the superhero Iron Man.",
+  "extract_html": "<p><i><b>Iron Man</b></i> is a 2008 American superhero film based on the Marvel Comics character Iron Man. Produced by Marvel Studios and distributed by Paramount Pictures, it is the first film in the Marvel Cinematic Universe (MCU). Directed by Jon Favreau and written by the teams of Mark Fergus &amp; Hawk Ostby and Art Marcum &amp; Matt Holloway, the film stars Robert Downey Jr. as Tony Stark / Iron Man alongside Terrence Howard, Jeff Bridges, Gwyneth Paltrow, Leslie Bibb, and Shaun Toub. In the film, world-famous industrialist and master engineer Stark builds a mechanized suit of armor to escape from captivity by a terrorist group, and then uses the suit to become the superhero Iron Man.</p>"
+}

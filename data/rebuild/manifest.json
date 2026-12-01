@@ -1,0 +1,91 @@
+{
+  "seed": 20261130,
+  "new_movie_assignment": {
+    "变形金刚4": "new_test",
+    "你的名字": "new_test",
+    "美人鱼": "new_test",
+    "七月与安生": "new_validation",
+    "复仇者联盟": "new_validation",
+    "小时代1": "new_validation",
+    "左耳": "train",
+    "疯狂动物城": "train",
+    "寻龙诀": "train",
+    "后会无期": "train",
+    "长城": "train",
+    "釜山行": "train",
+    "小时代3": "train",
+    "湄公河行动": "train"
+  },
+  "assignment_rule": "Sort previously uncovered movie names by SHA256(seed:name), first 3 new test, next 3 new validation, remaining train. No star-based movie assignment.",
+  "splits": {
+    "train": {
+      "rows": 46990,
+      "movies": {
+        "湄公河行动": 651,
+        "后会无期": 1847,
+        "寻龙诀": 1741,
+        "长城": 1286,
+        "左耳": 561,
+        "小时代3": 345,
+        "釜山行": 746,
+        "疯狂动物城": 175,
+        "十二生肖": 3927,
+        "九层妖塔": 3899,
+        "大圣归来": 3961,
+        "栀子花开": 3971,
+        "夏洛特烦恼": 3972,
+        "西游降魔篇": 3972,
+        "西游伏妖篇": 3987,
+        "爱乐之城": 3985,
+        "泰囧": 3972,
+        "何以笙箫默": 3992
+      },
+      "sha256": "541402015d4dff39d973ebd510bac7d0126a7a001545f3830a5411e9ea9b1195"
+    },
+    "validation": {
+      "rows": 7137,
+      "movies": {
+        "大鱼海棠": 2143,
+        "复仇者联盟2": 2142,
+        "七月与安生": 1063,
+        "复仇者联盟": 1123,
+        "小时代1": 666
+      },
+      "sha256": "620b3ef469dc160afbfa672504f063d434299369c40223c50fed8c38c43ef18f"
+    },
+    "new_test": {
+      "rows": 2080,
+      "movies": {
+        "美人鱼": 861,
+        "变形金刚4": 472,
+        "你的名字": 747
+      },
+      "sha256": "7b11ff793d00b65b67db10abcb77d2779ed42bc3e51abe96587ab50f4d775e9f"
+    },
+    "test_reused": {
+      "rows": 4285,
+      "movies": {
+        "美国队长3": 2142,
+        "钢铁侠1": 2143
+      },
+      "sha256": "a14e203ceb13feee08b13e0efcf2705871f7e0a56dd2fc41ffd979c7d096c075"
+    }
+  },
+  "filters": {
+    "invalid_text_or_star": 36173,
+    "heldout_exact_text_removed": 2409,
+    "duplicates": 26511
+  },
+  "conflicting_training_text_groups": 5380,
+  "checks": {
+    "movie_disjoint": true,
+    "normalized_exact_text_disjoint": true
+  },
+  "limitations": [
+    "Near paraphrase detection is not exhaustive.",
+    "Original archive prefix cannot be CRC-verified; reused prior verified row-shape recovery.",
+    "New tail data uses clustered row-window samples.",
+    "Star labels remain unreviewed.",
+    "Old test is reused comparison; new test must not be loaded by training scripts."
+  ]
+}

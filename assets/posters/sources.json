@@ -1,0 +1,94 @@
+[
+  {
+    "name": "泰囧",
+    "split": "train",
+    "title": "Lost in Thailand",
+    "description": "2012 Chinese film",
+    "source_page": "https://en.wikipedia.org/wiki/Lost_in_Thailand",
+    "image_url": "https://upload.wikimedia.org/wikipedia/en/f/fd/Lost-in-thailand-film-poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "file": "D:\\桌面\\影视评论\\assets\\posters\\泰囧.jpg",
+    "extract": "Lost in Thailand is a 2012 Chinese comedy film directed and co-written by Xu Zheng and starring Xu Zheng, Wang Baoqiang, and Huang Bo. The film is about three Chinese men traveling in Thailand: two competing scientists searching for their boss, and a tourist eager to explore the country. The film is Xu's directorial debut."
+  },
+  {
+    "name": "大圣归来",
+    "split": "train",
+    "title": "Monkey King: Hero Is Back",
+    "description": "2015 Chinese computer-animated film",
+    "source_page": "https://en.wikipedia.org/wiki/Monkey_King%3A_Hero_Is_Back",
+    "image_url": "https://upload.wikimedia.org/wikipedia/en/1/13/Monkey_King_Hero_is_Back_Chinese_film_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "file": "D:\\桌面\\影视评论\\assets\\posters\\大圣归来.jpg",
+    "extract": "Monkey King: Hero Is Back is a 2015 Chinese computer-animated fantasy adventure film written and directed by Tian Xiaopeng in his directorial debut. The film was released on 10 July 2015, and became the highest-grossing animated film in China until it was surpassed by the 2016 films Zootopia and Kung Fu Panda 3."
+  },
+  {
+    "name": "栀子花开",
+    "split": "train",
+    "title": "Forever Young (2015 film)",
+    "description": "2015 Chinese film",
+    "source_page": "https://en.wikipedia.org/wiki/Forever_Young_(2015_film)",
+    "image_url": "https://upload.wikimedia.org/wikipedia/en/1/1b/Forever_Young_2015_Chinese_film_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "file": "D:\\桌面\\影视评论\\assets\\posters\\栀子花开.jpg",
+    "extract": "Forever Young is a 2015 Chinese coming-of-age film directed by He Jiong and starring Li Yifeng and Zhang Huiwen. The film was released on July 10, 2015."
+  },
+  {
+    "name": "十二生肖",
+    "split": "train",
+    "title": "CZ12",
+    "description": "2012 Chinese-Hong Kong film by Jackie Chan",
+    "source_page": "https://en.wikipedia.org/wiki/CZ12",
+    "image_url": "https://upload.wikimedia.org/wikipedia/en/4/4c/ChineseZodiacHKposter.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "file": "D:\\桌面\\影视评论\\assets\\posters\\十二生肖.jpg",
+    "extract": "CZ12, also known as Armour of God III: Chinese Zodiac and Chinese Zodiac, is a 2012 action adventure comedy film co-written, co-produced and directed by Jackie Chan, who also starred as the main character in the film. A Chinese-Hong Kong co-production, the film is the third film of a franchise that began with Armour of God (1986) and its sequel, Armour of God II: Operation Condor (1991). The film co-stars Kwon Sang-woo, Liao Fan, Zoe Zhang, Anna Yao and Laura Weissbecker."
+  },
+  {
+    "name": "西游降魔篇",
+    "split": "train",
+    "title": "Journey to the West: Conquering the Demons",
+    "description": "2013 Chinese-Hong Kong film by Stephen Chow and Derek Kwok",
+    "source_page": "https://en.wikipedia.org/wiki/Journey_to_the_West%3A_Conquering_the_Demons",
+    "image_url": "https://upload.wikimedia.org/wikipedia/en/a/ab/JourneytotheWestConqueringtheDemons.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "file": "D:\\桌面\\影视评论\\assets\\posters\\西游降魔篇.jpg",
+    "extract": "Journey to the West: Conquering the Demons is a 2013 fantasy comedy film co-written and produced by Stephen Chow and co-directed by Chow and Derek Kwok. A Chinese-Hong Kong co-production, the movie was first announced in July 2011 and was released on 10 February 2013 in China. The film is a loose comedic re-interpretation of the 16th-century novel Journey to the West, a Chinese literary classic often believed to be written by Wu Cheng'en."
+  },
+  {
+    "name": "九层妖塔",
+    "error": "HTTP Error 429: Too many requests (f061ab2)"
+  },
+  {
+    "name": "爱乐之城",
+    "split": "train",
+    "title": "La La Land",
+    "description": "2016 film by Damien Chazelle",
+    "source_page": "https://en.wikipedia.org/wiki/La_La_Land",
+    "image_url": "https://upload.wikimedia.org/wikipedia/en/a/ab/La_La_Land_%28film%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "file": "D:\\桌面\\影视评论\\assets\\posters\\爱乐之城.png",
+    "extract": "La La Land is a 2016 American musical romantic comedy drama film written and directed by Damien Chazelle. It stars Ryan Gosling and Emma Stone as a struggling jazz pianist and an aspiring actress who meet and fall in love while pursuing their dreams in Los Angeles. The supporting cast includes John Legend, Rosemarie DeWitt, Finn Wittrock, and J. K. Simmons."
+  },
+  {
+    "name": "何以笙箫默",
+    "error": "HTTP Error 429: Too many requests (f061ab2)"
+  },
+  {
+    "name": "西游伏妖篇",
+    "error": "HTTP Error 429: Too many requests (76af2b0)"
+  },
+  {
+    "name": "夏洛特烦恼",
+    "error": "HTTP Error 429: Too many requests (f061ab2)"
+  },
+  {
+    "name": "大鱼海棠",
+    "error": "HTTP Error 429: Too many requests (f061ab2)"
+  },
+  {
+    "name": "复仇者联盟2",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "name": "钢铁侠1",
+    "error": "HTTP Error 429: Too many requests (76af2b0)"
+  },
+  {
+    "name": "美国队长3",
+    "error": "HTTP Error 429: Too many requests (76af2b0)"
+  }
+]

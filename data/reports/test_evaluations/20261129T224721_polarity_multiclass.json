@@ -1,0 +1,38 @@
+{
+  "evaluated_at": "2026-11-30T02:29:49.255695+00:00",
+  "model_version": "20261129T224721_polarity_multiclass",
+  "model_sha256": "3580e3d4d9f28ba5512a53b3ba185aaaf327293c7e76555f664bc4d784386fec",
+  "test_sha256": "651a67bf38311bf91972fc158f43c277c82847a95d184f8ac4b8a741a60ff805",
+  "test_rows": 4285,
+  "movies": [
+    {
+      "work_name": "美国队长3",
+      "n": 2142,
+      "actual_mean_stars": 3.828197945845005,
+      "predicted_mean_stars": 3.460038842006843,
+      "actual_ten_point": 7.65639589169001,
+      "predicted_ten_point": 6.920077684013686,
+      "signed_error_ten_point": -0.7363182076763239,
+      "actual_index": 70.70494864612512,
+      "predicted_index": 61.500971050171074,
+      "review_star_mae": 0.7497463705072185
+    },
+    {
+      "work_name": "钢铁侠1",
+      "n": 2143,
+      "actual_mean_stars": 3.971535230984601,
+      "predicted_mean_stars": 3.5321201042973187,
+      "actual_ten_point": 7.943070461969202,
+      "predicted_ten_point": 7.064240208594637,
+      "signed_error_ten_point": -0.8788302533745647,
+      "actual_index": 74.28838077461502,
+      "predicted_index": 63.303002607432965,
+      "review_star_mae": 0.7169756915777162
+    }
+  ],
+  "review_star_mae": 0.7333572071592783,
+  "five_star_macro_f1": 0.3081846692885987,
+  "movie_mean_star_mae": 0.40378711526272215,
+  "protocol": "Frozen current model evaluated without fitting, parameter changes or selection. The same test set was previously evaluated for the baseline; this is a model-version comparison, not a newly collected blind test.",
+  "actual_score_definition": "Arithmetic mean of user_rating in the exact test subset. Ten-point score = 2 * mean stars. Index = 25 * (mean stars - 1). These sample means are not the current platform-wide official movie ratings."
+}

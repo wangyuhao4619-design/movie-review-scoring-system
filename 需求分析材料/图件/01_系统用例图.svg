@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000"><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#253F55"/></marker></defs><rect width="100%" height="100%" fill="white"/>
+<text x="800.0" y="48" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="30" font-weight="700" fill="#15344A">影视评论自动评分系统用例图</text>
+<rect x="290" y="100" width="1020" height="810" fill="none" stroke="#253F55" stroke-width="2"/>
+<text x="800" y="145" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="24" font-weight="700" fill="#15344A">系统边界</text>
+<circle cx="130" cy="375" r="23" fill="white" stroke="#253F55" stroke-width="3"/>
+<path d="M130 398 V470 M88 430 H172 M130 470 L95 520 M130 470 L165 520" fill="none" stroke="#253F55" stroke-width="2.2"/>
+<text x="130" y="559" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="23" font-weight="700" fill="#15344A">分析用户</text>
+<circle cx="1470" cy="375" r="23" fill="white" stroke="#253F55" stroke-width="3"/>
+<path d="M1470 398 V470 M1428 430 H1512 M1470 470 L1435 520 M1470 470 L1505 520" fill="none" stroke="#253F55" stroke-width="2.2"/>
+<text x="1470" y="559" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="23" font-weight="700" fill="#15344A">数据与模型</text>
+<text x="1470" y="590" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="23" font-weight="700" fill="#15344A">维护者</text>
+<ellipse cx="565" cy="265" rx="215" ry="53" fill="#F1F6FA" stroke="#253F55" stroke-width="2"/>
+<text x="565" y="273" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="23" font-weight="400" fill="#15344A">UC01 分析单条评论</text>
+<path d="M173 430 L350 265" fill="none" stroke="#253F55" stroke-width="2.2"/>
+<ellipse cx="1050" cy="265" rx="215" ry="53" fill="#F1F6FA" stroke="#253F55" stroke-width="2"/>
+<text x="1050" y="273" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="23" font-weight="400" fill="#15344A">UC05 采集允许使用的评论</text>
+<path d="M1427 430 L1265 265" fill="none" stroke="#253F55" stroke-width="2.2"/>
+<ellipse cx="565" cy="430" rx="215" ry="53" fill="#F1F6FA" stroke="#253F55" stroke-width="2"/>
+<text x="565" y="438" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="23" font-weight="400" fill="#15344A">UC02 批量分析评论</text>
+<path d="M173 430 L350 430" fill="none" stroke="#253F55" stroke-width="2.2"/>
+<ellipse cx="1050" cy="430" rx="215" ry="53" fill="#F1F6FA" stroke="#253F55" stroke-width="2"/>
+<text x="1050" y="438" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="23" font-weight="400" fill="#15344A">UC06 整理训练数据</text>
+<path d="M1427 430 L1265 430" fill="none" stroke="#253F55" stroke-width="2.2"/>
+<ellipse cx="565" cy="595" rx="215" ry="53" fill="#F1F6FA" stroke="#253F55" stroke-width="2"/>
+<text x="565" y="603" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="23" font-weight="400" fill="#15344A">UC03 查看作品口碑</text>
+<path d="M173 430 L350 595" fill="none" stroke="#253F55" stroke-width="2.2"/>
+<ellipse cx="1050" cy="595" rx="215" ry="53" fill="#F1F6FA" stroke="#253F55" stroke-width="2"/>
+<text x="1050" y="603" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="23" font-weight="400" fill="#15344A">UC07 训练并登记模型</text>
+<path d="M1427 430 L1265 595" fill="none" stroke="#253F55" stroke-width="2.2"/>
+<ellipse cx="565" cy="760" rx="215" ry="53" fill="#F1F6FA" stroke="#253F55" stroke-width="2"/>
+<text x="565" y="768" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="23" font-weight="400" fill="#15344A">UC04 导出分析结果</text>
+<path d="M173 430 L350 760" fill="none" stroke="#253F55" stroke-width="2.2"/>
+<ellipse cx="1050" cy="760" rx="215" ry="53" fill="#F1F6FA" stroke="#253F55" stroke-width="2"/>
+<text x="1050" y="768" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="23" font-weight="400" fill="#15344A">UC08 评估与启用模型</text>
+<path d="M1427 430 L1265 760" fill="none" stroke="#253F55" stroke-width="2.2"/>
+<text x="800" y="956" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#15344A">角色表示操作者职责，第一版不要求开发账号体系。</text></svg>

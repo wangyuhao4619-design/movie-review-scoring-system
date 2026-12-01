@@ -1,0 +1,25 @@
+@startuml
+skinparam defaultFontName Microsoft YaHei
+title ACT03 单条评论分析活动图
+start
+:用户输入短评并提交;
+if (文本非空？) then (是)
+else (否)
+:提示补充文本，本次请求结束;
+stop
+endif
+:系统检查输入长度，超限时提示并等待用户确认;
+if (长度可接受或确认截断？) then (是)
+else (否)
+:用户取消，本次请求结束;
+stop
+endif
+:系统按当前模型预处理并推理;
+if (模型可用且推理成功？) then (是)
+else (否)
+:提示模型或推理错误，不显示评分;
+stop
+endif
+:计算五星期望与情感概率，显示指数及模型版本;
+stop
+@enduml

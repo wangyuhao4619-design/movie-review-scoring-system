@@ -1,0 +1,49 @@
+{
+  "type": "standard",
+  "title": "Lost in Thailand",
+  "displaytitle": "<i>Lost in Thailand</i>",
+  "namespace": {
+    "id": 0,
+    "text": ""
+  },
+  "wikibase_item": "Q893014",
+  "titles": {
+    "canonical": "Lost_in_Thailand",
+    "normalized": "Lost in Thailand",
+    "display": "<i>Lost in Thailand</i>"
+  },
+  "pageid": 37916038,
+  "thumbnail": {
+    "source": "https://upload.wikimedia.org/wikipedia/en/f/fd/Lost-in-thailand-film-poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "width": 264,
+    "height": 377
+  },
+  "originalimage": {
+    "source": "https://upload.wikimedia.org/wikipedia/en/f/fd/Lost-in-thailand-film-poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "width": 264,
+    "height": 377
+  },
+  "lang": "en",
+  "dir": "ltr",
+  "revision": "1358667664",
+  "tid": "8a5d6637-6485-11f1-aa85-ccc1671d7e5a",
+  "timestamp": "2026-06-10T04:33:34Z",
+  "description": "2012 Chinese film",
+  "description_source": "local",
+  "content_urls": {
+    "desktop": {
+      "page": "https://en.wikipedia.org/wiki/Lost_in_Thailand",
+      "revisions": "https://en.wikipedia.org/wiki/Lost_in_Thailand?action=history",
+      "edit": "https://en.wikipedia.org/wiki/Lost_in_Thailand?action=edit",
+      "talk": "https://en.wikipedia.org/wiki/Talk:Lost_in_Thailand"
+    },
+    "mobile": {
+      "page": "https://en.wikipedia.org/wiki/Lost_in_Thailand",
+      "revisions": "https://en.wikipedia.org/wiki/Special:History/Lost_in_Thailand",
+      "edit": "https://en.wikipedia.org/wiki/Lost_in_Thailand?action=edit",
+      "talk": "https://en.wikipedia.org/wiki/Talk:Lost_in_Thailand"
+    }
+  },
+  "extract": "Lost in Thailand is a 2012 Chinese comedy film directed and co-written by Xu Zheng and starring Xu Zheng, Wang Baoqiang, and Huang Bo. The film is about three Chinese men traveling in Thailand: two competing scientists searching for their boss, and a tourist eager to explore the country. The film is Xu's directorial debut.",
+  "extract_html": "<p><i><b>Lost in Thailand</b></i> is a 2012 Chinese comedy film directed and co-written by Xu Zheng and starring Xu Zheng, Wang Baoqiang, and Huang Bo. The film is about three Chinese men traveling in Thailand: two competing scientists searching for their boss, and a tourist eager to explore the country. The film is Xu's directorial debut.</p>"
+}

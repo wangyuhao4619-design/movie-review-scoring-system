@@ -1,0 +1,49 @@
+{
+  "type": "standard",
+  "title": "Goodbye Mr. Loser",
+  "displaytitle": "<i>Goodbye Mr. Loser</i>",
+  "namespace": {
+    "id": 0,
+    "text": ""
+  },
+  "wikibase_item": "Q21017049",
+  "titles": {
+    "canonical": "Goodbye_Mr._Loser",
+    "normalized": "Goodbye Mr. Loser",
+    "display": "<i>Goodbye Mr. Loser</i>"
+  },
+  "pageid": 47944928,
+  "thumbnail": {
+    "source": "https://upload.wikimedia.org/wikipedia/en/4/40/Goodbye_Mr_Loser_film_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "width": 266,
+    "height": 373
+  },
+  "originalimage": {
+    "source": "https://upload.wikimedia.org/wikipedia/en/4/40/Goodbye_Mr_Loser_film_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "width": 266,
+    "height": 373
+  },
+  "lang": "en",
+  "dir": "ltr",
+  "revision": "1387495666",
+  "tid": "f7f914ac-e7c7-11f1-ac1c-3543d09a2144",
+  "timestamp": "2026-11-24T05:29:07Z",
+  "description": "2015 Chinese film",
+  "description_source": "local",
+  "content_urls": {
+    "desktop": {
+      "page": "https://en.wikipedia.org/wiki/Goodbye_Mr._Loser",
+      "revisions": "https://en.wikipedia.org/wiki/Goodbye_Mr._Loser?action=history",
+      "edit": "https://en.wikipedia.org/wiki/Goodbye_Mr._Loser?action=edit",
+      "talk": "https://en.wikipedia.org/wiki/Talk:Goodbye_Mr._Loser"
+    },
+    "mobile": {
+      "page": "https://en.wikipedia.org/wiki/Goodbye_Mr._Loser",
+      "revisions": "https://en.wikipedia.org/wiki/Special:History/Goodbye_Mr._Loser",
+      "edit": "https://en.wikipedia.org/wiki/Goodbye_Mr._Loser?action=edit",
+      "talk": "https://en.wikipedia.org/wiki/Talk:Goodbye_Mr._Loser"
+    }
+  },
+  "extract": "Goodbye Mr. Loser is a 2015 Chinese comedy film directed by Yan Fei and Peng Damo, and starring Shen Teng, Ma Li, Yin Zheng, Wang Zhi, Ai Lun, Tian Yu, Song Yang, Chang Yuan and Li Ping. The film is based on a play of the same name. It was released on 30 September 2015. Starring a cast of largely non-film comedians, the film became an enormous sleeper hit in China and was fueled by explosive word of mouth.",
+  "extract_html": "<p><i><b>Goodbye Mr. Loser</b></i> is a 2015 Chinese comedy film directed by Yan Fei and Peng Damo, and starring Shen Teng, Ma Li, Yin Zheng, Wang Zhi, Ai Lun, Tian Yu, Song Yang, Chang Yuan and Li Ping. The film is based on a play of the same name. It was released on 30 September 2015. Starring a cast of largely non-film comedians, the film became an enormous sleeper hit in China and was fueled by explosive word of mouth.</p>"
+}

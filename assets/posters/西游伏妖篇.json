@@ -1,0 +1,49 @@
+{
+  "type": "standard",
+  "title": "Journey to the West: The Demons Strike Back",
+  "displaytitle": "<i>Journey to the West: The Demons Strike Back</i>",
+  "namespace": {
+    "id": 0,
+    "text": ""
+  },
+  "wikibase_item": "Q21450514",
+  "titles": {
+    "canonical": "Journey_to_the_West:_The_Demons_Strike_Back",
+    "normalized": "Journey to the West: The Demons Strike Back",
+    "display": "<i>Journey to the West: The Demons Strike Back</i>"
+  },
+  "pageid": 48026882,
+  "thumbnail": {
+    "source": "https://upload.wikimedia.org/wikipedia/en/2/2f/Journey_to_the_West_The_Demons_Strike_Back_poster.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "width": 250,
+    "height": 350
+  },
+  "originalimage": {
+    "source": "https://upload.wikimedia.org/wikipedia/en/2/2f/Journey_to_the_West_The_Demons_Strike_Back_poster.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "width": 250,
+    "height": 350
+  },
+  "lang": "en",
+  "dir": "ltr",
+  "revision": "1382293561",
+  "tid": "7bb3f7d1-d24a-11f1-9d1f-2ac89d23d20d",
+  "timestamp": "2026-10-27T21:07:57Z",
+  "description": "2017 Chinese-Hong Kong film by Tsui Hark",
+  "description_source": "local",
+  "content_urls": {
+    "desktop": {
+      "page": "https://en.wikipedia.org/wiki/Journey_to_the_West%3A_The_Demons_Strike_Back",
+      "revisions": "https://en.wikipedia.org/wiki/Journey_to_the_West%3A_The_Demons_Strike_Back?action=history",
+      "edit": "https://en.wikipedia.org/wiki/Journey_to_the_West%3A_The_Demons_Strike_Back?action=edit",
+      "talk": "https://en.wikipedia.org/wiki/Talk:Journey_to_the_West%3A_The_Demons_Strike_Back"
+    },
+    "mobile": {
+      "page": "https://en.wikipedia.org/wiki/Journey_to_the_West%3A_The_Demons_Strike_Back",
+      "revisions": "https://en.wikipedia.org/wiki/Special:History/Journey_to_the_West%3A_The_Demons_Strike_Back",
+      "edit": "https://en.wikipedia.org/wiki/Journey_to_the_West%3A_The_Demons_Strike_Back?action=edit",
+      "talk": "https://en.wikipedia.org/wiki/Talk:Journey_to_the_West%3A_The_Demons_Strike_Back"
+    }
+  },
+  "extract": "Journey to the West: The Demons Strike Back is a 2017 fantasy adventure comedy film directed by Tsui Hark. The film is co-produced by China and Hong Kong, and is a sequel to Stephen Chow's 2013 film Journey to the West: Conquering the Demons. It was produced and co-written by both Tsui and Chow.",
+  "extract_html": "<p><i><b>Journey to the West: The Demons Strike Back</b></i> is a 2017 fantasy adventure comedy film directed by Tsui Hark. The film is co-produced by China and Hong Kong, and is a sequel to Stephen Chow's 2013 film <i>Journey to the West: Conquering the Demons</i>. It was produced and co-written by both Tsui and Chow.</p>"
+}
